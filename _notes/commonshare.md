@@ -1,6 +1,6 @@
 ---
 title: Realigning Incentives in Global Supply Chains for Impact Claims—Investing in CommonShare
-date: 2023-08-14
+date: 2022-11-23
 author: Jahed Momand & Matthew Stotts
 company: commonshare
 sectors:

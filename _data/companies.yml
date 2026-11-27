@@ -1,4 +1,6 @@
-# Portfolio companies, in the order they appear on the portfolio page.
+# Selected investments, in portfolio display order.
+# Includes 39 Fund I companies plus WattCarbon and 4Sight Labs.
+# Stride and Quicksilver are excluded by GP decision.
 #
 # id:            short name used in links
 # url:           company website (leave blank if unknown)
@@ -8,6 +10,8 @@
 # note:          file name of an investment note in _notes/ (without .md)
 # essay:         link to a Substack essay about the company
 # year, stage:   optional; shown on the portfolio page when filled in
+# featured:      show in the home-page sector index
+# note_label:    override "Investment note" for source-based company profiles
 
 - id: lgnd
   name: LGND
@@ -15,39 +19,64 @@
   sectors: [oceans, shared-layers]
   blurb: AI-native geospatial embeddings; the last-mile infrastructure that makes Earth observation useful inside real workflows.
   essay: https://ceruleanventures.substack.com/p/earth-scale-problems-earth-scale
+  note: lgnd
+  featured: true
+
+- id: 4sight-labs
+  name: 4Sight Labs
+  sectors: [manufacturing, energy, shared-layers]
+  blurb: Predictive intelligence connecting live industrial data with maintenance, quality and energy decisions.
+  note: 4sight-labs
+  featured: true
+
+- id: wattcarbon
+  name: WattCarbon
+  sectors: [energy, shared-layers]
+  blurb: Measurement, verification and transaction records for distributed energy markets.
+  note: wattcarbon
+  featured: true
 
 - id: epoch
   name: Epoch
   url: https://epoch.blue
   sectors: [supply-chains, oceans]
-  blurb: First-mile supply-chain intelligence, including watersheds and aquaculture. Selected as the technology platform for WWF's Codex Planetarius; 500M hectares under geospatial AI.
+  blurb: First-mile supply-chain intelligence, including environmental data for watersheds and aquaculture.
   note: epoch
+  featured: true
 
 - id: piq-energy
   name: Piq Energy
   url:
   sectors: [energy]
-  blurb: AI on grid data for utilities, IPPs, and data centers. $2M ARR in ten months.
+  blurb: AI on grid data for utilities, IPPs, and data centers.
   essay: https://ceruleanventures.substack.com/p/unlocking-the-grid-for-renewable-688
+  note: piq-energy
+  featured: true
 
 - id: gazelle
   name: Gazelle
   url: https://gazelle.earth
   sectors: [shared-layers]
   blurb: Low-code spatial and environmental data workflows for project developers.
+  note: gazelle
+  featured: true
 
 - id: earthbanc
   name: Earthbanc
   url: https://earthbanc.io
   sectors: [oceans, shared-layers]
-  blurb: Satellite-enabled dMRV across the climate-finance lifecycle, including mangroves. $0 → $25M ARR in four years; $80M AstraZeneca program.
+  blurb: Satellite-enabled dMRV across the climate-finance lifecycle, including mangroves.
   note: earthbanc
+  featured: true
 
 - id: abeya
   name: Abeya
   url:
   sectors: [food-ag]
   blurb: "Farmer-generated data through WhatsApp-first field workflows: regenerative procurement, EUDR, traceability."
+  note: abeya
+  essay: https://ceruleanventures.substack.com/p/what-happens-when-software-starts
+  featured: true
 
 - id: meridia
   name: Meridia
@@ -55,6 +84,7 @@
   sectors: [food-ag]
   blurb: Land-titling and parcel verification data for first-mile compliance.
   note: meridia
+  featured: true
 
 - id: commonshare
   name: CommonShare
@@ -62,6 +92,7 @@
   sectors: [supply-chains]
   blurb: "Collaborative traceability: shared claims rails for suppliers, certifiers, standards bodies, and retailers."
   note: commonshare
+  featured: true
 
 - id: elio
   name: Elio
@@ -69,18 +100,23 @@
   sectors: [manufacturing]
   blurb: AI-powered eco-design for pharma and manufacturing process design.
   note: elio
+  featured: true
 
 - id: treeconomy
   name: Treeconomy
   url:
   sectors: [oceans, shared-layers]
   blurb: Natural-capital data products for project development and diligence, including mangroves.
+  note: treeconomy
+  featured: true
 
 - id: oneshot
   name: OneShot
   url:
   sectors: [shared-layers]
   blurb: Open methodologies and registry infrastructure for carbon markets.
+  note: oneshot
+  featured: true
 
 - id: renoster
   name: Renoster
@@ -88,6 +124,7 @@
   sectors: [shared-layers]
   blurb: Remote sensing, LiDAR, and open scientific rubrics for carbon transparency.
   note: renoster
+  featured: true
 
 - id: quantum-energy
   name: Quantum Energy
@@ -95,18 +132,15 @@
   sectors: [energy]
   blurb: Lifecycle-aware energy procurement and externality accounting.
   note: quantum-energy
-
-- id: watt-carbon
-  name: Watt Carbon
-  url:
-  sectors: [energy]
-  blurb: Verified decarbonization assets.   # TODO: confirm
+  featured: true
 
 - id: jasmine-energy
   name: Jasmine Energy
   url:
   sectors: [energy]
-  blurb:   # TODO: one line on what Jasmine Energy does
+  blurb: Worked on renewable-energy certificate transactions and power-purchase infrastructure.
+  note: jasmine-energy
+  note_label: Historical profile
 
 - id: ethichub
   name: EthicHub
@@ -114,6 +148,7 @@
   sectors: [food-ag]
   blurb: Financing platform for smallholder farmers.
   note: ethichub
+  featured: true
 
 - id: asoba
   name: Asoba
@@ -121,9 +156,151 @@
   sectors: [energy]
   blurb: Distributed energy for African markets.
   note: asoba
+  featured: true
 
 - id: silta
   name: Silta
   url:
-  sectors: []
+  sectors: [shared-layers]
   blurb: Infrastructure-finance diligence rails.
+  note: silta
+
+- id: popular-power
+  name: Popular Power
+  sectors: [energy]
+  blurb: Monitoring, operations and reporting software for solar operators.
+  note: popular-power
+  essay: https://ceruleanventures.substack.com/p/this-ai-for-solar-platform-popular-3ab
+  featured: true
+
+- id: pentatonic
+  name: Pentatonic
+  sectors: [manufacturing, supply-chains]
+  blurb: Materials lifecycle management connecting design, sourcing and circular supply chains.
+  note: pentatonic
+  featured: true
+
+- id: enduring-planet
+  name: Enduring Planet
+  sectors: [shared-layers]
+  blurb: Working-capital financing and financial operations for climate entrepreneurs.
+  note: enduring-planet
+
+- id: ecodrive
+  name: Ecodrive
+  sectors: [shared-layers]
+  blurb: Environmental-project funding integrated into ecommerce and customer engagement.
+  note: ecodrive
+
+- id: omnigeo
+  name: OmniGeo
+  sectors: [food-ag, shared-layers]
+  blurb: Environmental measurement and modeling for agricultural supply chains. Originally MRV Studio.
+  note: omnigeo
+  featured: true
+
+- id: arc-carrot
+  name: ARC / Carrot
+  sectors: [supply-chains]
+  blurb: Financial tools to support supplier decarbonization through corporate procurement.
+  note: arc-carrot
+
+- id: bitgreen
+  name: Bitgreen
+  sectors: [energy, shared-layers]
+  blurb: Financial infrastructure connecting decarbonization projects with capital.
+  note: bitgreen
+
+- id: checker
+  name: Checker
+  sectors: [shared-layers]
+  blurb: Integration infrastructure connecting institutional financial systems and tokenized assets.
+  note: checker
+
+- id: exchequer
+  name: Exchequer
+  sectors: [shared-layers]
+  blurb: Financial instruments designed to support more durable liquidity for token-based projects.
+  note: exchequer
+
+- id: helios
+  name: Helios
+  sectors: [energy]
+  blurb: A financing platform developed for smaller commercial and industrial solar projects.
+  note: helios
+
+- id: informal-systems
+  name: Informal Systems
+  sectors: [shared-layers]
+  blurb: Open-source infrastructure, security engineering and collaborative financial systems.
+  note: informal-systems
+
+- id: greentrade
+  name: GreenTrade
+  sectors: [shared-layers]
+  blurb: Carbon-project sourcing, quality assessment, financing and procurement.
+  note: greentrade
+  note_label: Company profile
+
+- id: empower
+  name: Empower
+  sectors: [manufacturing, supply-chains]
+  blurb: Digital material records connecting collection, recycling and circular supply chains.
+  note: empower
+  note_label: Company profile
+
+- id: regen-network
+  name: Regen Network
+  sectors: [food-ag, shared-layers]
+  blurb: Infrastructure for ecological data, credit origination and environmental markets.
+  note: regen-network
+  note_label: Company profile
+
+- id: sustainable-bitcoin-protocol
+  name: Sustainable Bitcoin Protocol
+  sectors: [energy, shared-layers]
+  blurb: Environmental verification and financial infrastructure for Bitcoin's energy use.
+  note: sustainable-bitcoin-protocol
+
+- id: thallo
+  name: Thallo
+  sectors: [shared-layers]
+  blurb: Carbon-market infrastructure connecting project supply, registries and buyers.
+  note: thallo
+
+- id: cedar
+  name: Cedar
+  sectors: [shared-layers]
+  blurb: Environmental-asset market infrastructure. Originally Neutral Labs.
+  note: cedar
+
+- id: nibiru
+  name: Nibiru
+  sectors: [shared-layers]
+  blurb: Blockchain infrastructure and applications for interoperable financial markets.
+  note: nibiru
+
+- id: masa-finance
+  name: Masa Finance
+  sectors: [shared-layers]
+  blurb: Our original investment focused on digital identity and access to credit.
+  note: masa-finance
+
+- id: kyve
+  name: KYVE Network
+  url: https://www.kyve.network/
+  sectors: [shared-layers]
+  blurb: Infrastructure for standardized, validated and persistent historical data.
+  note: kyve
+
+- id: digital-gaia
+  name: Digital Gaia
+  sectors: [food-ag, shared-layers]
+  blurb: Developed ecological modeling and decision-support tools for land stewards.
+  note: digital-gaia
+
+- id: covalent
+  name: Covalent
+  sectors: [shared-layers]
+  blurb: Developed registry and marketplace infrastructure for carbon-removal projects.
+  note: covalent

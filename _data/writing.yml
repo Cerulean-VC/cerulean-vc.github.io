@@ -1,6 +1,36 @@
 # Essays on Substack, newest first.
 # sectors: ids from sectors.yml. The home page shows the newest essay for each sector.
 
+- title: "What Happens When Software Starts Doing the Trader’s Job?"
+  url: https://ceruleanventures.substack.com/p/what-happens-when-software-starts
+  date: 2026-11-26
+  dek: The hard part was reaching the producers. AI is changing the economics of building from their side of the market.
+  sectors: [food-ag, supply-chains]
+
+- title: "What Software Can Actually Run in a Global Supply Chain - and Why You Keep Buying From the Same People"
+  url: https://ceruleanventures.substack.com/p/what-software-can-actually-run-in
+  date: 2026-11-10
+  dek: Cheaper supplier investigation and coordination can change who gets to trade.
+  sectors: [supply-chains]
+
+- title: "Software is Coming for the Rest of the Economy: Cerulean’s Thesis on Open Source AI for the Physical World"
+  url: https://ceruleanventures.substack.com/p/software-is-coming-for-the-rest-of
+  date: 2026-11-05
+  dek: AI is opening a market far larger than software's existing budgets, across the services and decisions that keep physical industries moving.
+  sectors: []
+
+- title: "Report from the Norrsken Fixathon: From Public Data to a Physical AI Product in 48 hours"
+  url: https://ceruleanventures.substack.com/p/report-from-the-norrsken-fixathon
+  date: 2026-10-15
+  dek: Five decisions to prototype, the datasets and open tools behind them, and how to test whether they help.
+  sectors: [shared-layers]
+
+- title: "The Software Layer That Unlocks Energy Capacity: AI for the Physical World"
+  url: https://ceruleanventures.substack.com/p/the-software-layer-that-unlocks-energy
+  date: 2026-10-09
+  dek: What Piq Energy's modeled battery-coordination study teaches founders about building software for the physical economy.
+  sectors: [energy]
+
 - title: Open Source (AI) Strategy For The Physical Economy
   url: https://ceruleanventures.substack.com/p/open-source-ai-strategy-for-the-physical
   date: 2026-08-12

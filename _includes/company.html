@@ -19,7 +19,7 @@
     {%- endif %}
     {%- if c.note or c.essay %}
     <div class="company-links">
-      {%- if c.note %}<a href="{{ '/notes/' | append: c.note | append: '/' | relative_url }}">Investment note</a>{% endif -%}
+      {%- if c.note %}<a href="{{ '/notes/' | append: c.note | append: '/' | relative_url }}">{{ c.note_label | default: 'Investment note' | escape }}</a>{% endif -%}
       {%- if c.essay %}<a href="{{ c.essay }}">Essay on Substack</a>{% endif -%}
     </div>
     {%- endif %}

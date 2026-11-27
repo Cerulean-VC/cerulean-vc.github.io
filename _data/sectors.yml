@@ -3,24 +3,24 @@
 
 - id: food-ag
   name: Food & ag
-  description: Farm data, land records and smallholder finance
+  description: Producer tools, sourcing and agricultural finance
 
 - id: energy
   name: Energy
-  description: Grid data, energy procurement and distributed power
+  description: Grid planning, energy procurement and distributed power
 
 - id: supply-chains
   name: Supply chains
-  description: First-mile intelligence and traceability
+  description: Supplier intelligence, verification and trade coordination
 
 - id: manufacturing
   name: Manufacturing
-  description: Process design for pharma and industry
+  description: Process design and resource-efficient production
 
 - id: oceans
   name: Oceans
-  description: Watersheds, aquaculture and mangroves
+  description: Ocean intelligence, aquaculture and coastal ecosystems
 
 - id: shared-layers
   name: Shared layers
-  description: Maps, measurement and verification used across every sector
+  description: Geospatial tools, measurement, verification and market infrastructure

@@ -1,17 +1,18 @@
 ---
+revised: 2026-11-27
 title: A Full-Stack Approach to the Nature-Based Carbon Economy—Investing in Earthbanc
-date: 2023-08-14
+date: 2021-11-01
 author: Jahed Momand & Matthew Stotts
 company: earthbanc
 sectors:
 - oceans
 - shared-layers
-description: Earthbanc has built a comprehensive approach to climate finance with the potential to become a top 100 international bank (min. $250B AUM) and the first to…
+description: Our historical Earthbanc investment case connected ecological monitoring, project finance and payments to land stewards.
 redirect_from:
 - /portfolio/cerulean-ventures-blog/a-full-stack-approach-to-the-nature-based-carbon-economyinvesting-in-earthbanc/
 ---
 
-Earthbanc has built a comprehensive approach to climate finance with the potential to become a top 100 international bank (min. $250B AUM) and the first to do so entirely through originating carbon credits for natural capital assets (coastal wetlands, forests, agriculture) which will provide payments to under-banked citizens in emerging economies for their stewardship and regeneration efforts.
+Earthbanc's approach to climate finance connects carbon-credit origination for natural capital assets, including coastal wetlands, forests and agriculture, with payments to the people undertaking stewardship and regeneration work.
 
 Earthbanc has built partnerships with the United Nations Convention to Combat Desertification (UNCCD) and European Space Agency (ESA) and SIX (the Swiss Stock Exchange) to issue Sustainable Land Bonds that generate carbon offsets for purchasers. Sold as forward contracts, Earthbanc bonds provide low-cost debt for countries borrowing money to develop sustainable agriculture, reforestation and conservation projects. Coupled with a patent-pending monitoring and verification system utilizing dedicated access to ESA satellites, Earthbanc will provide payment streams to citizens on the ground in those countries doing the work to fight climate change by stewarding nature-based solutions. By building the complete lifecycle of climate finance, Earthbanc is poised to become a high-growth, high-impact climate tech leader in both the regulated and voluntary carbon credit markets.
 
@@ -65,7 +66,7 @@ The four co-founders at Earthbanc have the key areas of business leadership cove
 
 In the Founder and CEO [Tom Duncan](https://www.linkedin.com/in/tomduncaninvestment/), the team has a proven leader who has written the book on *Land Restoration,* quite literally, with one of the leaders in the field, after practicing land restoration for 10 years. Before Earthbanc, he co-founded an AgTech startup developing algae bioreactor technology, which exited in a reverse merger on the Australian stock exchange. He went on to design and deliver large scale regenerative agriculture and land restoration projects throughout Asia and Australia, and has experience across sales, marketing, product, as well as asset management.
 
-Earthbanc’s co-founder and current COO / CFO, [Chau Tang-Duncan](https://www.linkedin.com/in/chautangduncan/), brings over a decade of experience working in financial services, risk management, and compliance, managing accounts worth $10m to $500m for large banks such as Commonwealth Bank and the UKTI. Additionally, she knows the corporate ESG space inside and out, helping companies understand ESG, and identify, assess, and manage their ESG risks. Her experience is critical in managing the expectations of the flagship clients AstraZeneca and Swedbank and shepherding them to close for Earthbanc.
+Earthbanc’s co-founder, [Chau Tang-Duncan](https://www.linkedin.com/in/chautangduncan/), brought experience in financial services, risk management and compliance. Her work helping companies identify, assess and manage environmental and social risks was relevant to the financing and customer relationships described in our original investment case.
 
 Technical architecture and product is led by Co-founder and CTO [Antonin Stoklasek](https://www.linkedin.com/in/antonin-stoklasek). Antonin built fintech software for Raiffeisenbank in Switzerland, Austria Central Europe, and also rolled out several new digitally-enabled community banks in the USA. Previously he was Principal Developer at AVG Technologies, a cyber security platform with 250 million  users. He is an experienced tech leader in fintech, privacy and security, and blockchain, and has managed large tech teams and projects across Europe.
 
@@ -88,8 +89,6 @@ They also have courted and won major business from a Europe-based corporate part
 Starting with the United Nations Convention to Combat Desertification, [Earthbanc has an impressive headstart in the supply-side of the market](https://earthbanc.io/earthbanc-announces-partnership-with-the-unccd-to-finance-land-restoration-and-carbon-removal/), given that the universal problem for carbon registries in 2022 is supply constraint.
 
 The UNCCD has identified 2.5 billion hectares of land at risk of desertification, and has $43bn in commitments to restore land and sequester carbon. Farmers, smallholders, and NGOs across 129 countries can set targets and achieve Land Degradation Neutrality (LDN) by enabling investment via Earthbanc. The opportunity can be up to 2.9 billion tonnes of carbon sequestered annually from IPCC estimates. These targets and associated LDC metrics have been embedded into Earthbanc’s SLBs, enabling businesses to achieve net zero emissions targets, and using digital MRV technologies enabled by Earthbanc to continuously monitor ecosystems and determine if LDN targets are met.
-
-In addition to this supply opportunity, the African Development Bank has signed on to offer significant land rights to Earthbanc. The AfDB is a pan-African financier and investor with $208 billion AUM, and will be a customer of the forward carbon credit SLB.
 
 All told, the team has manufactured a huge supply pipeline and opportunity, and now needs to scale themselves to address it with the efficacy and confidence necessary to win in the market and get it to where we all need it to be.
 

@@ -1,6 +1,6 @@
 ---
 title: Making the $2.6T Pharma Industry Sustainable by Design—Investing in Elio
-date: 2025-02-19
+date: 2024-02-08
 author: Matthew Stotts
 company: elio
 sectors:

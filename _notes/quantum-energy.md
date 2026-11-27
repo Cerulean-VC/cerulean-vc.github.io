@@ -1,6 +1,6 @@
 ---
 title: Optimizing Energy Allocation and Purchase Decisions—Investing in Quantum Energy
-date: 2023-08-14
+date: 2022-12-08
 author: Jahed Momand & Matthew Stotts
 company: quantum-energy
 sectors:

@@ -4,8 +4,15 @@ layout: default
 {%- assign company = site.data.companies | where: "id", page.company | first -%}
 <article>
   <div class="page-head">
-    <p class="stamp">Investment note · {{ page.date | date: "%b %-d, %Y" }} · {{ page.author }}</p>
+    <p class="stamp">{{ page.note_type | default: 'Investment note' | escape }} · {{ page.date | date: "%b %-d, %Y" }} · {{ page.author | escape }}</p>
     <h1 class="page-title note-title">{{ page.title }}</h1>
+    {%- if page.source_period %}
+    <p class="note-context">Adapted from our {{ page.source_period | escape }} investment materials. The rationale and expectations reflect that period.</p>
+    {%- elsif page.profile_period %}
+    <p class="note-context">A company profile based on {{ page.profile_period | escape }} materials.</p>
+    {%- else %}
+    <p class="note-context">This historical note records the investment rationale and expectations described in our original materials.</p>
+    {%- endif %}
   </div>
   <div class="prose">
 {{ content }}

@@ -8,11 +8,11 @@ body_class: home
   <p class="stamp">Thesis v{{ thesis.version }}, {{ thesis.version_date }}. <a href="{{ '/thesis/' | relative_url }}">Read it</a> or <a href="https://github.com/{{ repo }}/commits/main/{{ thesis.path }}">see what changed</a>.</p>
   <h1 class="thesis-line">AI will finish what software started.</h1>
   <div class="argument">
-    <p><strong>Software made the information economy machine-readable.</strong> Media, finance and commerce moved onto computers because their work was already information.</p>
-    <p><strong>The physical economy stayed behind.</strong> Farms, grids, factories, supply chains and oceans run on data that is messy, fragmented, regulated, local and full of tacit expertise. Software could record their transactions. It could not read their operations.</p>
-    <p><strong>AI can.</strong> Models turn satellite imagery, grid telemetry and field records into maps, forecasts and decisions inside the systems operators already use.</p>
+    <p><strong>The physical economy runs on expertise.</strong> Farms, grids, factories, supply chains and oceans depend on people who investigate, engineer, verify, plan and coordinate.</p>
+    <p><strong>AI expands what software can do.</strong> Open-source models and scientific tools, combined with physical-world observations and industry knowledge, let small teams deliver more of that work. Lower costs can bring expertise to new customers and make new transactions possible.</p>
+    <p><strong>We back founders building on that opportunity.</strong> Cerulean invests globally at pre-seed in companies using AI to expand software into the services and operations that run the physical economy. A useful first product can earn the knowledge, relationships and trust to take on more of the system around it.</p>
   </div>
-  <p class="statement">{{ site.description }}</p>
+  <p class="statement">We look for businesses whose commercial success improves how the world uses energy, materials, land, water and ecosystems.</p>
   <div class="terms">
     <dl class="terms-list">
       {%- for t in site.data.terms.summary %}
@@ -23,15 +23,28 @@ body_class: home
   </div>
 </section>
 
+<section class="section" aria-labelledby="open-source">
+  <div class="section-head">
+    <h2 id="open-source">Open the shared layers. Own the operating loops.</h2>
+  </div>
+  <div class="prose">
+    <p>Open models, scientific software and shared reference data give founders a foundation to build on. Common identifiers, transparent methods and interoperable standards help fragmented industries coordinate, while neutral governance reduces dependence on any single supplier.</p>
+    <p>We back companies that turn those shared capabilities into dependable services. They earn their position through industry access, integration, distribution and customer trust. Open-source products can be part of that advantage.</p>
+  </div>
+  <div class="more-links">
+    <a href="https://ceruleanventures.substack.com/p/open-source-ai-strategy-for-the-physical">Our open-source strategy →</a>
+  </div>
+</section>
+
 <section class="section" aria-labelledby="where-we-invest">
   <div class="section-head">
     <h2 id="where-we-invest">Where we invest</h2>
-    <p>Companies appear under every sector they work in.</p>
+    <p>Selected investments across the physical economy and the infrastructure that helps it work.</p>
   </div>
   <div class="index-head" aria-hidden="true"><div>Sector</div><div>Companies</div><div>Latest writing</div></div>
   <div class="index">
     {%- for s in site.data.sectors %}
-    {%- assign cos = site.data.companies | where_exp: "c", "c.sectors contains s.id" %}
+    {%- assign cos = site.data.companies | where: "featured", true | where_exp: "c", "c.sectors contains s.id" %}
     {%- assign essays = site.data.writing | where_exp: "w", "w.sectors contains s.id" | sort: "date" | reverse %}
     {%- assign essay = essays | first %}
     <div class="index-row">
@@ -60,5 +73,5 @@ body_class: home
 </section>
 
 <section class="subscribe">
-  <p>We publish essays on the physical economy on Substack. <a class="link-arrow" href="{{ site.substack_url }}">Subscribe →</a></p>
+  <p>We write about open-source AI, physical industries and the companies expanding what software can do. <a class="link-arrow" href="{{ site.substack_url }}">Subscribe →</a></p>
 </section>

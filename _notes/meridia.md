@@ -1,6 +1,7 @@
 ---
+revised: 2026-11-27
 title: Verifiably Sustainable Supply Chains — Investing in Meridia
-date: 2024-04-26
+date: 2023-11-03
 author: Jahed Momand & Matthew Stotts
 company: meridia
 sectors:
@@ -30,7 +31,7 @@ The global coffee and cocoa markets represent a substantial opportunity for Meri
 
 Meridia's solution addresses key challenges faced by commodities buyers like Barry Callebaut and Cargill, who need to ensure their sourcing, processing, exporting, shipping, and logistics, importing, and distribution are compliant with a range of regulations related to traceability, sustainability, labor rights, and anti-deforestation. Moreover, increasing consumer demand for transparency and sustainability puts additional pressure on these companies to ensure their supply chains are ethical and sustainable. Meridia's field data solutions enable companies to verify the provenance of their products, monitor and manage risks, and report accurately to consumers and regulators. Importantly, the Meridia solution set is not dependent on field level implementations or processes that create time and cost burdens on smallholder farmers.
 
-In addition to the ICE contract, Meridia has a significant pipeline of customers for its data and supply chain solutions, including contracts with Barry Callebaut (signed), Unilever (signed), Cargill, and active discussions with Mondelez, Louis Dreyfuss OFI, Mars, Nestlé, ETG, Fairtrade, Rainforest Alliance, RSPO among others.
+Our original investment case also considered the opportunity to extend Meridia's data and supply-chain solutions across commodity buyers and certification workflows.
 
 With a beachhead market established in cocoa and coffee, there are still five remaining opportunities carved out by the EU anti-deforestation Regulation (EUDR)—soy, cattle products, wood, rubber, and palm oil. With ICE as a partner driving the adoption of these commodities into EUDR-regulated commodities trading, the market for Meridia’s solution will radically expand in the coming years. With land provenance data, they will also be able to monitor changes in land management practices that can then enable them to assist with environmental asset origination, e.g. carbon credits derived from insetting. The market timing is impeccable.
 

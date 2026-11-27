@@ -243,6 +243,7 @@ a.pill:hover { background: var(--tag-hover); color: var(--ink); }
 .further li { padding: 8px 0; }
 .further a { font-weight: 600; color: var(--link); }
 .note-title { font-size: clamp(30px, 3.6vw, 44px); }
+.note-context { max-width: 720px; margin: 16px 0 0; font-size: 14px; line-height: 1.6; }
 .back { margin: 56px 0 0; font-size: 15px; font-weight: 600; }
 .back a { color: var(--link); }
 

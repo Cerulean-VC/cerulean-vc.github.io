@@ -1,6 +1,7 @@
 ---
+revised: 2026-11-27
 title: Payments for Ecosystem Services Benefits to Drive the Regenerative Transition— Investing in Epoch
-date: 2024-05-28
+date: 2024-02-08
 author: Jahed Momand & Matthew Stotts
 company: epoch
 sectors:
@@ -47,9 +48,7 @@ Given this assumption, the global packaged food market is $2.4 trillion, and one
 - Danone: Danone aims to become carbon neutral by 2050, with an interim target of reducing emissions by 50% by 2030 (Danone, 2021).
 - Mondelez International: Mondelez aims to reduce its end-to-end CO2e emissions by 10% by 2025, using a 2018 baseline (Mondelez International, 2020).
 
-If the GHG emissions of these conglomerates map to their market volume, it could mean as much as 10-50% of the commodity volumes running through an insetting verifier. In the case of Nestlé, that would mean 35 billion CHF in sales requiring verification and payments for ecosystem services in the bull case, and something more like 1-3 billion CHF in a bear case. In the bear case this yields an enterprise account value of $5,000,000 annually with 0.5% fees on a 1 billion CHF monitored revenue stream. In the bull case this one customer can be worth as much as $175M annually. You only need a few of these types of customers to have a very large, outlier company.
-
-The global opportunity as measured right now in 2024 is $700B of commodity import/export that needs verification. If Epoch is a 1% index on that volume, it’s at $7B in enterprise revenue, and at current SaaS payment network multiples, a $40B to $70B company.
+Our original investment case considered how verification and payments for ecosystem services could become part of recurring procurement workflows. The commercial opportunity depended on adoption by buyers and producers, the volume of activity supported, and the value delivered by the platform.
 
 ## Product-Market Fit
 

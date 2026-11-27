@@ -1,6 +1,7 @@
 ---
+revised: 2026-11-27
 title: Powering the Distributed Energy Revolution in Africa — Investing in Asoba
-date: 2024-07-19
+date: 2024-05-15
 author: Jahed Momand & Matthew Stotts
 company: asoba
 sectors:
@@ -20,7 +21,7 @@ This is just the first step on a long journey — Asoba has its eye on VPPs, dis
 
 **Product-Market Fit:** Asoba has built a critical solution for SSA’s rapid expansion of renewable energy and has the potential to become a driving force in decentralized renewable energy for developing and emerging markets.
 
-**Revenue and Customer Traction:** Current contracted revenues reached $180,000 in booked annual recurring revenue (ARR) and a pipeline in excess of $8M ARR with just under $6M of that under MOU.
+**Customer Development:** Our original investment case focused on translating early energy-market relationships into repeatable deployments and a scalable operating business.
 
 **Product Platform and Potential for Network Effects:** A VPP is by definition a network that grows in value with each new participant. Asoba’s VPP enables intra-country grids and has the potential for cross-border network effects as well.
 

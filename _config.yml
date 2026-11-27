@@ -2,7 +2,7 @@
 # Builds on GitHub Pages with the default Jekyll build. See README.md.
 
 title: Cerulean Ventures
-description: Cerulean is a pre-seed venture capital firm backing founders globally who are applying AI to drive systemic change for people and planet.
+description: Cerulean is a global pre-seed venture firm backing founders using AI and open-source infrastructure to expand software into the services and operations of the physical economy.
 lang: en
 logo: /assets/img/logo.png
 image: /assets/img/og.png
@@ -17,7 +17,9 @@ social:
 
 # Used for the thesis "see what changed" link when building outside GitHub Pages.
 # GitHub Pages fills this in automatically from the repository.
-github_repo: OWNER/REPO
+github_repo: Cerulean-VC/cerulean-vc.github.io
+repository: Cerulean-VC/cerulean-vc.github.io
+baseurl: ""
 
 substack_url: https://ceruleanventures.substack.com
 linkedin_url: https://www.linkedin.com/company/cerulean-ventures
