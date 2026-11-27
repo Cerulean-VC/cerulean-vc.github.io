@@ -4,34 +4,31 @@ date: 2024-05-23
 author: Cerulean Ventures
 company: gazelle
 sectors: [shared-layers]
-description: Gazelle's founding experience in project development led to reusable software for environmental and spatial analysis.
-source_period: Q2 2024
+description: Gazelle makes environmental and spatial analysis reusable through connected data pipelines, processing and analytical workflows.
 ---
 
-Gazelle's founders encountered the problem while trying to develop environmental projects themselves. Feasibility work in Kenya and Tanzania required data that was difficult to assemble and analyze. Turning that information into a decision meant navigating specialist tools and substantial consulting work.
+Environmental project developers need to turn spatial data into practical decisions. Feasibility studies and monitoring work often require specialist tools, extensive data preparation and substantial consulting effort.
 
-They began building tools to solve those problems. That experience became the basis for a platform that brings environmental data, processing and analysis into reusable workflows.
+Gazelle brings environmental data, processing and analysis into reusable workflows. Its founders bring direct experience with this problem through project-development work in Kenya and Tanzania.
 
 ## From data preparation to a decision
 
-Our investment memo described four connected parts of the product: data pipelines, storage, analysis and the delivery of useful insights.
+The product connects four parts of the work: data pipelines, storage, analysis and the delivery of useful insights.
 
-A customer could bring in spatial data, combine it with imagery and other sources, standardize it and apply a workflow to a particular question. Once created, an analytical workflow could be reused or adapted to another project.
+A customer can bring in spatial data, combine it with imagery and other sources, standardize it and apply a workflow to a particular question. An analytical workflow can then be reused or adapted to another project.
 
 That is a meaningful shift in the economics of environmental analysis. A feasibility study or monitoring task often includes preparation that other teams have already performed in a slightly different form. Capturing the repeatable parts in software can make specialist knowledge available to more users.
 
-## Why we invested
+## Why we back Gazelle
 
-We saw an opportunity to build a product that could become deeply embedded in a customer's work. Analysts, scientists and business leaders needed to collaborate around the same underlying information. A platform that connected their tasks could grow more useful as it accumulated workflows and integrations.
+We see an opportunity to build a product deeply embedded in a customer's work. Analysts, scientists and business leaders need to collaborate around the same underlying information. A platform that connects their tasks can grow more useful as it accumulates workflows and integrations.
 
-The original route to market emphasized project developers and adjacent environmental applications. Design partnerships could help the team build templates around real decisions, then make those capabilities useful to a wider set of customers.
+Project developers offer a concrete starting point. Working with customers on real decisions helps the team build templates that can make specialist capabilities useful to a wider market.
 
-The founders combined engineering, remote-sensing science and commercial experience. Their initial work as prospective project developers also gave them direct experience of the problem they were solving.
+The founders combine engineering, remote-sensing science and commercial experience. Their field knowledge connects the technical product with the decisions customers need to make.
 
-## The questions ahead
+## Expand access to environmental expertise
 
-The investment depended on customers choosing reusable software over familiar consulting processes and existing geospatial products. Established imagery, mapping and analytics providers could expand into the same workflows.
+Reusable software changes the economics of delivering analysis. Work that requires a bespoke project can become a repeatable service, opening access to more customers and more frequent decisions.
 
-Demand also depended partly on the health of environmental project markets. Changes in standards, regulation or project economics could affect customer spending.
-
-The enduring opportunity was to reduce the work between environmental observations and decisions. [Explore Gazelle](https://gazelle.earth).
+We believe Gazelle can build a valuable position by reducing the work between environmental observations and decisions. [Explore Gazelle](https://gazelle.earth).

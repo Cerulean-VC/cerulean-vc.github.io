@@ -6,12 +6,11 @@ company: greentrade
 sectors: [shared-layers]
 description: GreenTrade connects carbon-project sourcing, quality assessment, financing and procurement.
 note_type: Company profile
-profile_period: March 2026
 ---
 
-GreenTrade is a Fund I portfolio company working across the process of sourcing, financing and managing carbon credits.
+GreenTrade works across the process of sourcing, financing and managing carbon credits.
 
-Its company materials describe an integrated service for corporate buyers and financial institutions. That work includes evaluating projects, arranging purchases, structuring financing and managing the resulting portfolio.
+Its integrated service for corporate buyers and financial institutions includes evaluating projects, arranging purchases, structuring financing and managing the resulting portfolio.
 
 ## Connecting projects and purchasers
 
@@ -23,10 +22,10 @@ The company also works with spot purchases, pre-purchase arrangements and longer
 
 ## A continuing operating relationship
 
-The service extends beyond a purchase. GreenTrade's materials describe portfolio monitoring, reporting, retirement of credits and technical integration for order processing and data exchange.
+The service extends beyond a purchase to portfolio monitoring, reporting, retirement of credits and technical integration for order processing and data exchange.
 
 Bringing those activities together can give a customer a common point of coordination across a fragmented market. It also requires ongoing attention to project quality, delivery schedules and changing standards.
 
-This profile summarizes GreenTrade's March 2026 description of its business. It provides company context within our Fund I portfolio.
+Project knowledge and a continuing customer relationship create a foundation for serving more of this market. The same information that supports a purchase can inform financing, portfolio management and subsequent procurement decisions.
 
 [Explore the other companies in our portfolio]({{ '/portfolio/' | relative_url }}).

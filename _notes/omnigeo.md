@@ -4,34 +4,33 @@ date: 2022-11-02
 author: Cerulean Ventures
 company: omnigeo
 sectors: [food-ag, shared-layers]
-description: Our original investment in OmniGeo, then MRV Studio, focused on environmental measurement grounded in agricultural customer needs.
-source_period: Q4 2022
+description: OmniGeo connects environmental measurement and modeling with the operating needs of agricultural supply chains.
 ---
 
-OmniGeo was called MRV Studio when we made our original investment. The team was building tools to help agricultural businesses understand and verify the environmental effects of activity in their supply chains.
+OmniGeo's approach helps agricultural businesses understand and verify the environmental effects of activity in their supply chains.
 
-Our conviction began with a practical observation. Many organizations needed better monitoring, reporting and verification, but a general-purpose environmental-data platform would be difficult to finance without a customer who had an immediate reason to use it.
+Our conviction starts with a practical observation. Environmental measurement becomes commercially valuable when it helps a customer make a decision, evaluate a project or substantiate a claim.
 
-MRV Studio proposed starting with a specific need in agricultural supply chains and building its technology around that work.
+OmniGeo connects that specific customer need with the data and modeling required to serve it.
 
 ## A customer foothold for a broader platform
 
-The original approach combined satellite observations, soil information and digital models of land. Together, these could help businesses assess projects, understand environmental changes and produce evidence for claims about their supply chains.
+The approach combines satellite observations, soil information and digital models of land. Together, these can help businesses assess projects, understand environmental changes and produce evidence for claims about their supply chains.
 
-The team had relationships that could support agricultural pilots. We saw those relationships as a way to learn which measurements mattered, test the product in actual conditions and build a platform with applications beyond the first deployment.
+Relationships in agriculture provide a way to identify which measurements matter and evaluate analytical methods in real conditions. That field access creates a foundation for a platform with applications beyond a single deployment.
 
-That connection between a customer problem and the underlying data infrastructure was central to our investment. The product would develop through use in a real operating setting.
+The connection between a customer problem and the underlying data infrastructure is central to our investment. Use in a real operating setting gives the product a clear purpose and a source of practical feedback.
 
 ## Technical and entrepreneurial experience
 
-The founding team brought prior company-building experience alongside an interest in applying active inference and other modeling approaches to ecological systems. Our memo identified the combination of technical capability and access to agricultural settings as an important advantage.
+The founding team brings company-building experience alongside expertise in applying active inference and other modeling approaches to ecological systems. We value the combination of technical capability and access to agricultural settings.
 
-The ambition was to make environmental evidence useful for decisions about projects and supply chains. That required a connection between observations, models and the claims a customer wanted to make.
+The ambition is to make environmental evidence useful for decisions about projects and supply chains. That means connecting observations and models with the questions a customer needs to answer.
 
-## What remained uncertain
+## Why we back OmniGeo
 
-The company was at an early stage. Other teams were building competing measurement products, and the commercial value of particular analytical approaches still needed to be demonstrated.
+Agricultural supply chains contain repeated decisions about land, production and sourcing. Software that makes environmental conditions understandable can earn a recurring role in those decisions.
 
-The original investment case depended on turning pilot access and technical expertise into a product that customers would use repeatedly. It forms part of our continuing interest in software built around the decisions of the physical economy.
+We see a strong opportunity where field relationships and technical expertise meet. A useful customer problem gives the team a starting point; repeatable measurement and analysis can expand the scope of the service.
 
-[Read our current thesis]({{ '/thesis/' | relative_url }}).
+[Read our thesis]({{ '/thesis/' | relative_url }}).

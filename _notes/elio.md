@@ -1,34 +1,34 @@
 ---
-title: Making the $2.6T Pharma Industry Sustainable by Design—Investing in Elio
+title: "Making Pharmaceutical Manufacturing Sustainable by Design: Investing in Elio"
 date: 2024-02-08
 author: Matthew Stotts
 company: elio
 sectors:
 - manufacturing
-description: Cerulean recently committed to the co-founders of Elio CEO Kami Krista and CTO Kamil Mroczek. Elio provides an AI-powered eco-design software platform that…
+description: Elio brings AI-powered eco-design into pharmaceutical process development, connecting scientific decisions with environmental performance.
 redirect_from:
 - /portfolio/cerulean-ventures-blog/making-the-26-trillion-pharma-industry-sustainable-by-designinvesting-in-eli/
 ---
 
-Cerulean recently committed to the co-founders of [Elio CEO Kami Krista](https://at.linkedin.com/in/kamikrista) and [CTO Kamil Mroczek](https://www.linkedin.com/in/kamilmroczek/). Elio provides an AI-powered eco-design software platform that integrates sustainability directly into the process design phase of manufacturing. They are tackling the massive drug development value chain in the pharmaceutical industry with a powerful combination of deep technical insights and close collaboration with commercial partners.
+We back [Elio CEO Kami Krista](https://at.linkedin.com/in/kamikrista) and [CTO Kamil Mroczek](https://www.linkedin.com/in/kamilmroczek/) for their combination of scientific expertise, software capability and industry access. Elio's AI-powered eco-design platform integrates environmental understanding into the process design phase of manufacturing. The team brings deep technical insight and close collaboration with commercial partners to the pharmaceutical value chain.
 
-Elio furthers Cerulean’s thesis for investing in systems change through redesigning business processes with nature-positive outcomes by design. Elio joins other powerful sustainable supply-chain companies in Cerulean’s portfolio like [CommonShare](https://www.commonshare.com/), [Meridia](https://meridia.land/) and [Epoch](https://epoch.blue/).
+Our conviction is that environmental understanding has the greatest commercial leverage when it informs decisions before a process is locked in. Elio puts that understanding in the hands of the scientists and engineers making those decisions.
 
-Our co-investors in the [$2M pre-Seed round](https://www.eu-startups.com/2025/02/elio-secures-e1-9-million-to-transform-sustainable-manufacturing-with-ai-driven-eco-design/) included Stefan Oschmann (former CEO of Merck) and $200M Munich-based VC, Ananda Impact Ventures.
+Elio serves as the system of record for data generation at one of the world's ten largest pharmaceutical companies by market capitalization.
 
-### The Imperative of Eco-Design in the $2.6 Trillion Pharmaceutical Industry
+### Eco-design at the point of decision
 
 The pharmaceutical industry's commitment to improving human health also creates substantial environmental challenges. Manufacturing processes and early design decisions determine environmental consequences that persist for decades, making sustainable practices crucial from the outset.
 
-Eco-design represents a transformative approach by embedding environmental considerations into product development, where 80% of environmental impact is determined. This proactive strategy enables pharmaceutical companies to address environmental concerns at their source while delivering significant advantages: reduced waste and resource consumption throughout product lifecycles, alongside substantial cost savings in manufacturing and disposal processes.
+Eco-design embeds environmental considerations into product development. Choices about materials, equipment and process conditions affect resource use throughout a product's lifecycle. Evaluating those choices together can reveal opportunities to reduce waste and manufacturing costs.
 
 As the economic advantages of sustainability become increasingly central to business health, companies embracing Elio’s eco-design stand to gain competitive advantages through improved partner relationships and customer loyalty.
 
 ### Elio: Transforming Pharmaceutical Manufacturing Through Eco-Design
 
-Elio stands at the forefront of this transformation as an essential platform that integrates eco-design directly into pharmaceutical manufacturing processes. With $2M in secured funding, Elio is well-positioned to help scientists and engineers make environmentally conscious decisions from the earliest stages of development. This approach proves particularly valuable in the pharmaceutical industry, where complex stakeholder relationships and stringent regulatory requirements often complicate sustainability initiatives.
+Elio helps scientists and engineers evaluate environmental consequences from the earliest stages of process development. This is particularly valuable in pharmaceuticals, where complex stakeholder relationships and stringent regulatory requirements shape how manufacturing decisions are made.
 
-Elio's data-driven approach enables companies to begin implementing sustainable practices immediately, rather than waiting for perfect data sets. This pragmatic strategy helps organizations maintain momentum toward their sustainability targets while maximizing cumulative environmental impact.
+Elio helps teams work with available data, identify useful comparisons and improve their analysis as evidence develops. That makes environmental assessment a practical part of process design.
 
 Elio is going to market through strategic partnerships with industry leaders like Cytiva and ten23 health. Through CEO Kami Krista’s strategic foresight, Elio established the [Pharma Eco-design Consortium](https://www.cphi-online.com/the-cphi-sustainability-collective-a-new-page000715.html) to foster industry collaboration for sustainable manufacturing solutions, creating more data sharing between pharmaceutical suppliers by approaching it as part of a broader data access management framework.
 
@@ -38,7 +38,9 @@ Elio is going to market through strategic partnerships with industry leaders lik
 
 ### Systems Change by Understanding Existing System State
 
-Elio has had early success putting pharmaceutical manufacturing on the path to sustainability because the founders’s deep domain expertise and technical experience led them to invest in understanding the state of existing systems in pharmaceutical companies, then collaborating with companies along the value chain to build a comprehensive pathway to integrate eco-design principles into their manufacturing processes. By combining AI-powered software, industry collaboration, and data-driven decision-making, Elio enables pharma companies to embed sustainability into their operations from day one. As the industry moves toward a future where sustainability increasingly equals resilience, Elio stands ready to transform pharmaceutical manufacturing and its supply chains from the ground up.
+The founders bring a detailed understanding of how pharmaceutical companies work. Their combination of domain expertise, technical experience and industry relationships gives Elio a strong position from which to make eco-design part of everyday scientific decisions.
+
+We see a path from useful process-level analysis to a broader role in manufacturing design. Each decision connects scientific requirements, cost and environmental performance. Software that makes those connections understandable can become an essential part of how an industry develops its products.
 
 Stay up to date with Cerulean on [LinkedIn](https://www.linkedin.com/company/cerulean-ventures/), [Substack](https://ceruleanventures.substack.com/) and our [Website](/).
 

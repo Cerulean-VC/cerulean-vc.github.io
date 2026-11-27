@@ -5,40 +5,37 @@ revised: 2026-11-27
 author: Jahed Momand & Matthew Stotts
 company: nibiru
 sectors: [shared-layers]
-description: Our original Nibiru thesis examined interoperable financial markets and their potential role in financing emerging ecological assets.
-source_period: Q3 2022
+description: Nibiru's interoperable financial infrastructure connects markets across networks, with potential applications in environmental finance.
 redirect_from:
   - /portfolio/cerulean-ventures-blog/rapidly-scaling-climate-finance-with-responsible-leverageinvesting-in-nibiru/
 ---
 
-Our original Nibiru investment belonged to the financial-infrastructure part of Fund I. We were exploring how open networks could support markets for emerging environmental assets and the projects behind them.
+Open networks can expand access to financial markets. Our investment in Nibiru centers on infrastructure that connects assets, applications and participants across those networks.
 
-Those markets would need mechanisms for trading, price discovery and managing financial risk.
+Useful markets need mechanisms for trading, price discovery and managing financial risk.
 
-Nibiru was building a blockchain and financial applications within the Cosmos ecosystem, with an emphasis on interoperability and a usable trading experience.
+Nibiru's approach combines blockchain infrastructure and financial applications, with an emphasis on interoperability and a usable trading experience.
 
-## The original product thesis
+## Financial tools across connected networks
 
-The early roadmap included spot trading and derivative instruments. Our investment case considered how those capabilities could support markets across connected networks.
+Spot trading and derivative instruments serve complementary needs in a market. Connecting these capabilities across networks can give participants a broader set of tools and counterparties.
 
-Interoperability mattered because assets, participants and applications were distributed across different systems. A market confined to one network would have a narrower set of potential counterparties.
+Interoperability matters because assets, participants and applications are distributed across different systems. Connections between them make the wider market more accessible.
 
-We saw an opportunity for infrastructure that made financial tools available across those boundaries.
+We see an opportunity for infrastructure that makes financial tools available across those boundaries.
 
 ## The connection to environmental finance
 
-Our original hypothesis was that better financial infrastructure could eventually support assets associated with ecological projects. Forward transactions and risk-management tools might help coordinate the needs of project developers and buyers.
+Better financial infrastructure can also support new asset categories. In environmental finance, forward transactions and risk-management tools offer ways to coordinate the needs of project developers and buyers.
 
-That was an investment hypothesis about a possible use of the technology. Its realization depended on environmental assets and their market participants adopting the infrastructure.
+This is an expansion opportunity: applying interoperable financial tools to assets whose physical characteristics, verification and delivery requirements need to be reflected in the market design.
 
-The founding team brought experience in financial markets, product development and the Cosmos technology stack. We valued the ability to combine market design with execution across complex software systems.
+The founding team brings experience in financial markets, product development and the Cosmos technology stack. We value the ability to combine market design with execution across complex software systems.
 
-## The risks we underwrote
+## Our conviction
 
-Financial protocols face market volatility, liquidity constraints and implementation risk. Leveraged products add the possibility that liquidation and collateral mechanisms fail under extreme conditions.
+Market infrastructure becomes useful through the applications and transactions it supports. Reliable execution, accessible development tools and connections between networks can reinforce one another.
 
-Competition for developers and traders was also intense. A technically capable system needed sufficient adoption to create a functioning market.
+We believe open financial systems can broaden participation and create room for new markets. Nibiru addresses the technical foundation for that opportunity.
 
-This public edition retains the reasoning behind the original investment. It identifies the environmental-finance connection as the thesis we held at the time.
-
-[Read our current investment thesis]({{ '/thesis/' | relative_url }}).
+[Read our investment thesis]({{ '/thesis/' | relative_url }}).

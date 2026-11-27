@@ -5,38 +5,35 @@ revised: 2026-11-27
 author: Jahed Momand & Matthew Stotts
 company: masa-finance
 sectors: [shared-layers]
-description: Our original Masa Finance investment thesis focused on user-controlled identity and the information needed to broaden access to credit.
-source_period: Q4 2022
+description: Our Masa Finance investment centers on user-controlled identity and the information needed to broaden access to credit.
 redirect_from:
   - /portfolio/cerulean-ventures-blog/transforming-global-access-to-credit-with-web3-investing-in-masa-finance/
 ---
 
 Access to credit depends partly on whether a lender can evaluate a person's financial history. Many people participate productively in their local economies while remaining difficult to assess through conventional credit records.
 
-Masa Finance began with an ambition to broaden access to lending. As the team developed its product, it focused on identity as a foundation for that work.
+Our investment in Masa Finance centers on identity as a foundation for broader access to financial services.
 
 ## A record the user can control
 
-The original approach used non-transferable digital credentials to represent identity and associated information. The proposed system would let applications request access to data with the user's consent.
+Non-transferable digital credentials offer a way to represent identity and associated information. Applications can request access to those records with the user's consent.
 
-Our investment case considered how this could connect financial and other records across applications. Developers would have tools for issuing credentials, requesting information and using those records in services such as lending.
+Connecting financial and other records across applications creates a foundation for services such as lending. Developer tools for issuing credentials and requesting information make that connection practical.
 
-The opportunity required a combination of usable developer interfaces, appropriate privacy controls and a reason for people to participate.
+The opportunity brings together usable developer interfaces, appropriate privacy controls and a reason for people to participate.
 
-## Why we invested
+## Our conviction
 
-We believed identity was an important part of connecting digital financial systems with real-world economic activity.
+We believe identity is an important part of connecting digital financial systems with real-world economic activity.
 
-The founding team combined consumer-product experience with financial-services knowledge. Calanthia Mei brought a background in fintech investing, while Brendan Playford brought experience developing financial technology and operating in digital-asset markets.
+The founding team combines consumer-product experience with financial-services knowledge. Calanthia Mei brings a background in fintech investing, while Brendan Playford brings experience developing financial technology and operating in digital-asset markets.
 
-Our memo emphasized the team's ability to build, observe user behavior and change direction as it learned. That discipline mattered in an emerging market with uncertain adoption patterns.
+We value the team's combination of product execution and understanding of financial participation. Useful identity infrastructure must work for both application developers and the people whose records it represents.
 
-## The original uncertainties
+## Make a financial record more useful
 
-The investment depended on applications adopting a common identity approach and users finding it useful. Financial regulation, privacy requirements and the availability of lending partners would shape the opportunity.
+A person can have a rich economic history spread across disconnected systems. Making that information usable with appropriate consent can improve how a service understands its customer.
 
-There was also competition from other approaches to connecting conventional financial services with digital networks.
-
-This note preserves our original credit-and-identity rationale. It describes the opportunity evaluated at the time of investment.
+That is the investment opportunity: infrastructure that helps people carry useful evidence of their economic activity into the services they want to access.
 
 [Explore our shared infrastructure portfolio]({{ '/portfolio/' | relative_url }}#shared-layers).

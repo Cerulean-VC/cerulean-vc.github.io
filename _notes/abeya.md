@@ -4,30 +4,29 @@ date: 2024-12-11
 author: Cerulean Ventures
 company: abeya
 sectors: [food-ag]
-description: Our investment in Abeya, originally RhizoSource, connected farmer-generated data, regenerative procurement and direct trade.
-source_period: Q2 2024
+description: Abeya connects farmer-generated data, regenerative procurement and direct trade from the producer's side of the market.
 ---
 
 Food companies depend on farms whose productivity, climate exposure and working conditions they often struggle to see. That distance creates a procurement problem. A buyer needs to know where a crop came from, how it was grown and whether the supplier can deliver it.
 
-We invested in Abeya, then called RhizoSource, because the team was building that connection from the producer's side of the market.
+We back Abeya because the team builds that connection from the producer's side of the market.
 
 ## Start with a useful service for farmers
 
-The original product combined agronomic advice delivered through WhatsApp with a way for farmers to record information about their farms. Using a familiar interface reduced the work required to participate. Advice, access to buyers and incentives for regenerative practices gave farmers reasons to contribute data.
+Abeya combines agronomic advice delivered through WhatsApp with a way for farmers to record information about their farms. A familiar interface reduces the work required to participate. Advice, access to buyers and incentives for regenerative practices give farmers reasons to contribute data.
 
-That information could then support several jobs for a procurement team: trace a shipment to its origin, evaluate environmental claims, understand production practices and arrange purchases. The value came from connecting the record to a commercial transaction.
+That information supports several jobs for a procurement team: tracing a shipment to its origin, evaluating environmental claims, understanding production practices and arranging purchases. The value comes from connecting the record to a commercial transaction.
 
-Our investment memo focused on the relationship between these two sides. Farmers needed a practical benefit from supplying information. Buyers needed evidence they could use to source commodities and manage risk. A product that served both could become part of the recurring work of trade.
+The relationship between these two sides is central to our conviction. Farmers need a practical benefit from supplying information. Buyers need evidence they can use to source commodities and manage risk. A product that serves both can become part of the recurring work of trade.
 
 ## Why this team
 
-Jules Achard had worked in agricultural operations and supply chains before attempting to export cocoa himself. That experience exposed the operational work involved in bringing a crop to market, including securing an export license and working with local cooperatives.
+Jules Achard brings hands-on experience in agricultural operations, supply chains and cocoa exports. His knowledge spans the operational work of bringing a crop to market, including export licensing and relationships with local cooperatives.
 
-Co-founders Max Poupon and Sacha Malka brought food-production and agroforestry experience. We valued the team's willingness to learn the market through direct participation. Their understanding of field operations shaped the product and the way farmers would use it.
+Co-founders Max Poupon and Sacha Malka bring food-production and agroforestry experience. We value the team's willingness to learn the market through direct participation. Their understanding of field operations shapes the product and the way farmers use it.
 
 ## The investment conviction
 
-Our original thesis centered on procurement economics and situated data. Field records tied to particular farms, practices and transactions are difficult to assemble. The relationship that produces those records can matter as much as the software that processes them.
+Our conviction centers on procurement economics and field-level knowledge. Records tied to particular farms, practices and transactions are difficult to assemble. The relationship that produces those records can matter as much as the software that processes them.
 
 We expound on this view further, and on Abeya's startling traction here. [Read “What Happens When Software Starts Doing the Trader's Job?”](https://ceruleanventures.substack.com/p/what-happens-when-software-starts)

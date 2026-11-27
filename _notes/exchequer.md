@@ -4,34 +4,31 @@ date: 2024-01-23
 author: Cerulean Ventures
 company: exchequer
 sectors: [shared-layers]
-description: Our Exchequer investment examined financial instruments designed to improve the durability of liquidity for token-based projects.
-source_period: 2023–2024
+description: Our Exchequer investment centers on financial structures that align projects and liquidity providers over longer periods.
 ---
 
 Token-based projects need functioning markets so that participants can enter, exit and use their assets. Establishing that liquidity can be expensive. Incentives that attract capital briefly can also create selling pressure when recipients leave.
 
-Exchequer was developing a different financing structure around LP Notes, instruments intended to align the interests of projects and liquidity providers over a defined period.
+Exchequer's approach centers on LP Notes, instruments designed to align the interests of projects and liquidity providers over a defined period.
 
-## The original product idea
+## Align capital with the life of a project
 
-The proposal combined liquidity provision with a structured financial instrument. A project and its investors could commit assets under specified terms, with the design offering partial downside protection and participation in potential upside.
+The design combines liquidity provision with a structured financial instrument. A project and its investors commit assets under specified terms, with a structure designed to balance downside exposure and participation in potential upside.
 
-Our memo examined whether this structure could help projects build more durable liquidity and reduce their dependence on continually issuing new token incentives.
+We see an opportunity for this structure to support more durable liquidity and reduce dependence on continually issuing new token incentives.
 
-The opportunity extended to the infrastructure around issuance, redemption and the allocation of liquidity to trading venues.
+The opportunity extends to the infrastructure around issuance, redemption and the allocation of liquidity to trading venues.
 
-## Why we backed the founders
+## Why we back the founders
 
-Jan Pevzner brought experience in derivatives structuring, quantitative finance and market-making. Guyi Shen brought product development, company-building and experience with decentralized protocols.
+Jan Pevzner brings experience in derivatives structuring, quantitative finance and market-making. Guyi Shen brings product development, company-building and experience with decentralized protocols.
 
-The team had worked together on related financial technology before developing Exchequer. We valued their combination of market knowledge and the ability to implement financial structures in software.
+The team's experience working together in financial technology combines market knowledge with the ability to implement financial structures in software.
 
 ## A market-structure investment
 
-Cerulean's original conviction was that emerging financial communities needed tools that supported sustained development. A better liquidity structure could give technical projects more time to build and establish actual use.
+Our conviction is that emerging financial communities need tools that support sustained development. Better liquidity structures can give technical projects more time to build and establish useful applications.
 
-This was an early and technically demanding investment. The product needed to work under changing market conditions and attract participants who already had established alternatives.
+Market design matters to that outcome. The terms under which capital enters and leaves a network shape the incentives of its participants. Aligning those terms with a project's development creates a valuable financial-infrastructure opportunity.
 
-The memo explicitly recognized both adoption risk and the possibility that existing market incentives would favor speculation over the more stable structure the team proposed.
-
-Exchequer belongs to the financial-infrastructure part of our Fund I history: an attempt to improve the conditions under which new networks could develop. [Explore the rest of the portfolio]({{ '/portfolio/' | relative_url }}).
+[Explore the rest of the portfolio]({{ '/portfolio/' | relative_url }}).

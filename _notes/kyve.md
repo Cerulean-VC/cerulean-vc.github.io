@@ -5,38 +5,37 @@ revised: 2026-11-27
 author: Matthew Stotts & Jahed Momand
 company: kyve
 sectors: [shared-layers]
-description: Our KYVE investment thesis focused on the value of standardized, validated and persistent historical data for digital applications.
-source_period: Q2 2022
+description: KYVE provides infrastructure for standardized, validated and persistent historical data that developers can build on.
 redirect_from:
   - /portfolio/investing-in-kyve-network/
 ---
 
 Understanding environmental change requires a record that can be revisited. Measurements become more useful when researchers, developers and other participants can inspect the history behind a claim.
 
-Our original KYVE investment connected that need with infrastructure for standardizing, validating and preserving data streams.
+Our investment in KYVE connects that need with infrastructure for standardizing, validating and preserving data streams.
 
 ## Data that remains available
 
-KYVE's approach used distributed participants and permanent storage to maintain an accessible archive. Developers could build applications against a shared historical record rather than independently reconstructing the same data.
+KYVE's approach uses distributed participants and permanent storage to maintain an accessible archive. Developers can build applications against a shared historical record, reducing duplicated work reconstructing the same data.
 
-We saw potential value in the ability to revisit earlier states and use consistent information across systems.
+The ability to revisit earlier states and use consistent information across systems has substantial value.
 
-In the ecological applications we were considering, that could support the work of monitoring, reporting and verification. A persistent record could provide part of the infrastructure needed to compare changes over time.
+Ecological monitoring, reporting and verification are among the potential applications. A persistent record provides part of the infrastructure needed to compare changes over time.
 
-The quality of the observations entering a system remained important. Preserving information makes the record available for examination; its interpretation still depends on the methods and evidence behind it.
+The quality of the observations entering a system matters. Preserving information makes the record available for examination; its interpretation depends on the methods and evidence behind it.
 
-## Why we backed the team
+## Why we back the team
 
-Our memo emphasized the team's pace of execution and its engagement with other developers. The founders had demonstrated an ability to integrate with different blockchain ecosystems and work with the builders around them.
+The founders bring a demonstrated ability to integrate with different blockchain ecosystems and work with the builders around them. Their pace of execution and engagement with other developers support a product designed for broad use.
 
-We valued their technical delivery and willingness to learn from people with complementary expertise.
+We value their technical delivery and willingness to learn from people with complementary expertise.
 
-The broader opportunity was to make reliable historical data easier for developers to use, enabling applications that would otherwise need to maintain their own infrastructure.
+The broader opportunity is to make reliable historical data easier for developers to use, enabling applications that would otherwise need to maintain their own infrastructure.
 
-## The original conviction
+## Shared infrastructure with lasting value
 
-KYVE formed part of our early investment in the shared technical layers supporting environmental and financial applications. We believed durable records could help make those systems more inspectable and easier to build.
+We believe durable records can make environmental and financial systems more inspectable and easier to build. Shared infrastructure gives developers a foundation for applications whose value depends on understanding what happens over time.
 
-That hypothesis depended on adoption by developers and the usefulness of the data made available through the network.
+The more useful that foundation becomes to developers, the more applications it can support. KYVE addresses the recurring work of making data reliable, accessible and persistent.
 
 [Learn more about KYVE Network](https://www.kyve.network/).

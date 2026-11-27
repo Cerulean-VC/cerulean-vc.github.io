@@ -4,21 +4,20 @@ date: 2022-09-16
 author: Cerulean Ventures
 company: jasmine-energy
 sectors: [energy]
-description: A historical profile of Jasmine Energy, a Fund I investment working on renewable-energy certificates and power-purchase transactions.
+description: Renewable-energy certificates, power-purchase agreements and the transaction infrastructure at the center of our Jasmine Energy investment.
 note_type: Company profile
-profile_period: 2023–2024
 ---
 
-Jasmine Energy was a Fund I investment working on renewable-energy market infrastructure.
+Renewable-energy markets need reliable connections between electricity production, environmental attributes and buyers. Our Jasmine Energy investment centers on that transaction infrastructure.
 
-The company's business-model materials centered on renewable-energy certificates and power-purchase agreements. They considered services associated with certificate transactions, agreement origination and settlement.
+Renewable-energy certificates and power-purchase agreements serve different parts of the market. Certificate transactions connect buyers with documented environmental attributes. Power-purchase agreements connect electricity supply with longer-term customer demand.
 
 These activities sit between electricity production and the buyers seeking to purchase power or document its environmental attributes. They require reliable transaction records and coordination among market participants.
 
-Jasmine formed part of our early portfolio of companies exploring financial and data infrastructure for renewable energy. This historical profile describes the areas of work reflected in the company's materials.
+## Connect the transaction
 
-## Company outcome
+Origination, records and settlement each affect the usefulness of these markets. Bringing them together can reduce the coordination work required to complete a transaction and make participation more accessible.
 
-Jasmine Energy Inc.'s certificate of dissolution was filed in Delaware on October 24, 2025. The company remains represented here as a historical Fund I investment.
+The investment opportunity lies in the financial and data infrastructure around physical energy production. Clear records and dependable transactions help connect clean-energy supply with the customers who value it.
 
 [Explore our energy portfolio]({{ '/portfolio/' | relative_url }}#energy).

@@ -138,9 +138,9 @@
   name: Jasmine Energy
   url:
   sectors: [energy]
-  blurb: Worked on renewable-energy certificate transactions and power-purchase infrastructure.
+  blurb: Renewable-energy certificate transactions and power-purchase infrastructure.
   note: jasmine-energy
-  note_label: Historical profile
+  note_label: Company profile
 
 - id: ethichub
   name: EthicHub
@@ -195,7 +195,7 @@
 - id: omnigeo
   name: OmniGeo
   sectors: [food-ag, shared-layers]
-  blurb: Environmental measurement and modeling for agricultural supply chains. Originally MRV Studio.
+  blurb: Environmental measurement and modeling for agricultural supply chains.
   note: omnigeo
   featured: true
 
@@ -226,7 +226,7 @@
 - id: helios
   name: Helios
   sectors: [energy]
-  blurb: A financing platform developed for smaller commercial and industrial solar projects.
+  blurb: Financing for smaller commercial and industrial solar projects.
   note: helios
 
 - id: informal-systems
@@ -271,7 +271,7 @@
 - id: cedar
   name: Cedar
   sectors: [shared-layers]
-  blurb: Environmental-asset market infrastructure. Originally Neutral Labs.
+  blurb: Environmental-asset market infrastructure.
   note: cedar
 
 - id: nibiru
@@ -283,7 +283,7 @@
 - id: masa-finance
   name: Masa Finance
   sectors: [shared-layers]
-  blurb: Our original investment focused on digital identity and access to credit.
+  blurb: Digital identity and financial data for access to credit.
   note: masa-finance
 
 - id: kyve
@@ -296,11 +296,11 @@
 - id: digital-gaia
   name: Digital Gaia
   sectors: [food-ag, shared-layers]
-  blurb: Developed ecological modeling and decision-support tools for land stewards.
+  blurb: Ecological modeling and decision support for land stewards.
   note: digital-gaia
 
 - id: covalent
   name: Covalent
   sectors: [shared-layers]
-  blurb: Developed registry and marketplace infrastructure for carbon-removal projects.
+  blurb: Registry and marketplace infrastructure for carbon-removal projects.
   note: covalent

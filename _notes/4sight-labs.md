@@ -5,14 +5,13 @@ author: Cerulean Ventures
 company: 4sight-labs
 sectors: [manufacturing, energy, shared-layers]
 description: Our investment in 4Sight Labs connects live machine data, industrial context and predictive intelligence inside operating workflows.
-source_period: Q2 2026
 ---
 
 A machine can report its temperature, power consumption and operating state all day without helping anyone decide when to intervene. The readings need context. Which asset produced them? What does normal operation look like? Does a change signal a developing problem, or simply a different production schedule?
 
 Industrial businesses have spent years connecting equipment and collecting these records. Turning them into useful predictions still often requires a separate engineering project for each site.
 
-We invested in 4Sight Labs because we see an opportunity to make that work repeatable. The company is building predictive intelligence around the live data already moving through industrial systems.
+We back 4Sight Labs because we see an opportunity to make that work repeatable. The company is building predictive intelligence around the live data already moving through industrial systems.
 
 ## Start with the connections customers already have
 
@@ -32,23 +31,23 @@ The intended destination for a prediction is an existing operating workflow: a m
 
 Our investment case focuses on those decisions and their economics. Avoided downtime, lower waste and better energy use are benefits customers can evaluate against the cost of deployment and operation.
 
-The initial opportunity is predictive decision support. Broader optimization would need to earn its place through reliable performance in actual operating conditions.
+Predictive decision support gives 4Sight a concrete entry point. Reliable performance in operating conditions creates the foundation for broader optimization.
 
 ## Open models, industrial expertise
 
-4Sight combines open-weight time-series models with its own work on data interpretation, analytical workflows and deployment. Those models provide capabilities that an early team can build on. The company still has to do the industrial work around them.
+4Sight combines open-weight time-series models with its own work on data interpretation, analytical workflows and deployment. Shared models give the team a powerful foundation. Its industrial expertise makes those capabilities useful inside a customer's operation.
 
-That includes recognizing what a signal means, handling inconsistent records, selecting an appropriate method and making the result useful to an operator. Repeating those tasks across sites is the central product challenge.
+That includes recognizing what a signal means, handling inconsistent records, selecting an appropriate method and making the result useful to an operator. Making those tasks repeatable across sites is the heart of the product.
 
-Founder Dr. Yury Oleynik's experience at HiveMQ and Instana is relevant here. Industrial messaging and software observability both require an understanding of continuous data streams, complex systems and enterprise adoption. We valued that grounding in the infrastructure through which the product would reach customers.
+Founder Dr. Yury Oleynik brings experience from HiveMQ and Instana. Industrial messaging and software observability both require an understanding of continuous data streams, complex systems and enterprise adoption. We value that grounding in the infrastructure through which the product reaches customers.
 
-## What the investment depends on
+## Why we back 4Sight Labs
 
-Our original memo treated 4Sight as an early company with a promising technical entry point. The diligence follow-up made an important distinction: the working product used existing models, while custom foundation models and cross-customer federated learning remained future work.
+Industrial customers already generate the raw material for better operating decisions. 4Sight's opportunity is to turn that data into useful intelligence with far less site-specific engineering. Existing models provide the analytical foundation; interpretation, integration and dependable delivery create the customer value.
 
-The investment therefore rests on proving useful deployments first. Can the product interpret a new site's data with manageable setup? Do its predictions improve a consequential decision? Can the next customer benefit from reusable software rather than another extensive integration project?
+We see a compelling path from a useful first deployment to repeatable software: interpret a site's data, improve a consequential decision and carry the reusable capabilities into the next customer relationship.
 
-Learning across deployments is an opportunity that depends on customer permissions, comparable data and improvements that transfer between operating environments. The lasting advantage would come from earning those relationships and delivering reliable results.
+Customer relationships, permissioned data and experience across operating environments can strengthen that product over time. The commercial advantage comes from delivering reliable results where downtime, waste and energy use have immediate economic consequences.
 
 4Sight fits our conviction that AI can expand the work software performs in the physical economy. The starting point is a specific operating problem, existing machine data and a team capable of connecting the two.
 

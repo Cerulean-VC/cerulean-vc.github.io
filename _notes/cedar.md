@@ -1,42 +1,39 @@
 ---
-title: "Enabling Climate Finance at Scale: Investing in Neutral, Now Cedar"
+title: "Enabling Climate Finance at Scale: Investing in Cedar"
 date: 2023-06-16
 revised: 2026-11-27
 author: Jahed Momand & Matthew Stotts
 company: cedar
 sectors: [shared-layers]
-description: The original Neutral investment thesis, now represented under Cedar, focused on price discovery and risk management for environmental assets.
-source_period: Q1 2023
+description: Cedar's investment proposition centers on price discovery and risk management for environmental assets.
 redirect_from:
   - /portfolio/cerulean-ventures-blog/enabling-climate-finance-at-scaleinvesting-in-neutral-labs/
 ---
 
-We invested in the company then known as Neutral Labs, now represented in our portfolio as Cedar, around the problem of market fragmentation in environmental assets.
+Environmental assets need markets that connect the characteristics of a project with the requirements of a buyer. Our investment in Cedar centers on that opportunity.
 
-Project developers needed a clearer view of prices to plan and finance their work. Buyers needed to understand what they were purchasing and manage exposure over time. Fragmented markets made both tasks difficult.
+Project developers need a clearer view of prices to plan and finance their work. Buyers need to understand what they are purchasing and manage exposure over time. Fragmented markets make both tasks difficult.
 
 ## Preserve the differences between assets
 
 Carbon credits have characteristics that matter to buyers: methodology, origin, vintage and other project attributes. A market needs to preserve that information while helping participants find counterparties.
 
-Neutral's original proposal was an order book and matching system designed around those requirements. Buyers could express preferences for underlying attributes, and sellers could offer assets with those characteristics.
+Cedar's approach centers on an order book and matching system designed around those requirements. Matching buyers' preferences with sellers' assets makes the underlying attributes part of price discovery.
 
-The investment case also considered how a more reliable spot market could support financing and risk-management instruments.
+A reliable spot market also provides a foundation for financing and risk-management instruments.
 
-## Why we invested
+## Why we back Cedar
 
-We saw price discovery as part of the infrastructure required to finance environmental projects. A developer with a clearer view of future demand and pricing could make better decisions about which projects to pursue.
+We see price discovery as essential infrastructure for financing environmental projects. A developer with a clearer view of demand and pricing can make better decisions about which projects to pursue.
 
-For buyers, a market with usable records and financial tools could help coordinate purchases with future obligations.
+For buyers, a market with usable records and financial tools can help coordinate purchases with future obligations.
 
-The founding team combined product and financial-market knowledge with experience building energy and trading systems. Farouq Ghandour and Piotr Kosinski brought complementary skills to a problem involving both market design and software execution.
+The founding team combines product and financial-market knowledge with experience building energy and trading systems. Farouq Ghandour and Piotr Kosinski bring complementary skills to a problem involving both market design and software execution.
 
-## The adoption challenge
+## Infrastructure for market participation
 
-The original thesis depended on attracting participants from established commodity and financial markets. Those customers required appropriate custody, reliable records and a usable trading experience.
+Participants from commodity and financial markets need appropriate custody, reliable records and a usable trading experience. Bringing those requirements together with environmental-asset knowledge creates a valuable commercial role.
 
-Supply relationships, registry policies and financial regulation could all affect the platform. The team also needed to demonstrate that better technical infrastructure would be enough to change how customers traded.
-
-This note records the Neutral investment case at the time. The Cedar name provides continuity with the company in our portfolio today.
+Our conviction is that better market infrastructure can improve how environmental projects connect with capital. Price discovery, asset information and transaction execution reinforce one another.
 
 [Explore the rest of our portfolio]({{ '/portfolio/' | relative_url }}).

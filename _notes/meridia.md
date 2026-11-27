@@ -1,71 +1,73 @@
 ---
 revised: 2026-11-27
-title: Verifiably Sustainable Supply Chains — Investing in Meridia
+title: "Verifiably Sustainable Supply Chains: Investing in Meridia"
 date: 2023-11-03
 author: Jahed Momand & Matthew Stotts
 company: meridia
 sectors:
 - food-ag
-description: Global food commodity production is one of the biggest drivers of deforestation and climate change that we’ve identified. The team at Meridia have built the…
+description: Meridia connects field-level land knowledge with verification and traceability for global commodity supply chains.
 redirect_from:
 - /portfolio/cerulean-ventures-blog/verifiably-sustainable-supply-chains-investing-in-meridia/
 ---
 
-Global food commodity production is one of the biggest drivers of deforestation and climate change that we’ve identified. The team at Meridia have built the data infrastructure necessary to address deforestation reduction due to global commodity demand, and they have done so by engaging smallholder farmers in the global cocoa and coffee supply chains in an unprecedented way.
+Global commodity demand connects food production with land-use change. Buyers need to understand where their supply comes from and what happens on the land behind it. Meridia builds that understanding through field-level data and relationships with smallholder farmers.
 
-After years of perfecting their technology for documenting and analyzing smallhold farm plots in developing and emerging economies, Meridia has found strong product-market fit with the world’s largest CPG and commodities companies. They have [entered a product development and software licensing agreement](https://www.businesswire.com/news/home/20230913585926/en/ICE-to-Collaborate-with-Meridia-to-launch-the-ICE-Commodity-Traceability-Service-to-Support-Commercial-Trade-Affected-by-the-EU-Deforestation-Regulation) with the world’s second largest commodities trader, ICE (Intercontinental Exchange is the leader in trading commodities originating with smallholder farmers). Meridia will develop ICE’s data platform for certified deforestation-free products as mandated by the EU Deforestation Regulation (EUDR), poised to come into effect in 2024.
+Meridia combines technology for documenting and analyzing smallholder farm plots with the requirements of large commodity buyers. Its [product-development and software-licensing agreement with Intercontinental Exchange (ICE)](https://www.businesswire.com/news/home/20230913585926/en/ICE-to-Collaborate-with-Meridia-to-launch-the-ICE-Commodity-Traceability-Service-to-Support-Commercial-Trade-Affected-by-the-EU-Deforestation-Regulation) connects that field-level knowledge with commodity-market infrastructure.
 
-The EUDR mandates that traders of cattle, wood, cocoa, soy, palm oil, coffee, rubber sign digital due diligence statements a) attesting to the origin of the commodity and b) certifying that it did not result in deforestation. This is a tall ask, but given Meridia’s unfair advantage in this market, we were compelled to back the team.
+The EU Deforestation Regulation makes origin and land-use evidence central to trade in covered commodities. Buyers need reliable information about the plots behind their supply. We back Meridia for its ability to make that information useful across the supply chain.
 
 ### Market Opportunity & Impact
 
-The coffee market was valued at $102.15 billion in 2019 and is projected to grow at a CAGR of 4.22% to reach $155.64 billion by 2026. Meanwhile, the cocoa market was worth $9.38 billion in 2020 and is expected to grow at a CAGR of 3.44% to reach $11.43 billion by 2027.
+Coffee and cocoa connect large global markets with fragmented networks of producers. Verification at origin is valuable to the buyers, traders and processors coordinating those networks.
 
-ICE controls 90% and 60% of trading across the cocoa and coffee markets respectively, constituting $70B in trading value annually, which Meridia’s products will audit, analyze and verify.
-
-Smallholder farms, defined as farms under 10 hectares, produce around 80% of the world's coffee and 90% of the world's cocoa. This presents a significant opportunity for Meridia to positively impact the lives of tens of thousands of people directly and hundreds of thousands in smallholder farming communities. Meridia’s focus on leveraging technology to lessen or eliminate the burden of global compliance from smallholder farmers is supported by creating value for trading markets participants like ICE, but also its ability to sell deeper analytics and supply chain insights to the major commodity aggregators.
+Smallholders are central to these supply chains. Making their land and production records usable to buyers can support market access while reducing duplicated verification work. Meridia creates value for downstream trading and sourcing businesses through better evidence and deeper supply-chain insight.
 
 ### Market Fit for Meridia's Solutions
 
-The global coffee and cocoa markets represent a substantial opportunity for Meridia and leverages years of technology development on agricultural data and land monitoring systems. Further, Meridia's innovative field data solutions can revolutionize the trading, processing, and sourcing of additional commodities markets (e.g. Palm Oil) by enhancing transparency, compliance, and sustainability without introducing cost burdens on smallholder farmers.
+Meridia's agricultural data and land-monitoring capabilities address recurring needs in coffee and cocoa. The same foundations can support additional commodity markets where buyers need reliable evidence of origin and land use.
 
-Meridia's solution addresses key challenges faced by commodities buyers like Barry Callebaut and Cargill, who need to ensure their sourcing, processing, exporting, shipping, and logistics, importing, and distribution are compliant with a range of regulations related to traceability, sustainability, labor rights, and anti-deforestation. Moreover, increasing consumer demand for transparency and sustainability puts additional pressure on these companies to ensure their supply chains are ethical and sustainable. Meridia's field data solutions enable companies to verify the provenance of their products, monitor and manage risks, and report accurately to consumers and regulators. Importantly, the Meridia solution set is not dependent on field level implementations or processes that create time and cost burdens on smallholder farmers.
+Commodity buyers need to verify provenance, manage sourcing risks and report accurately to customers and regulators. Meridia connects field records with those decisions. Its commercial position comes from serving the organizations that need reliable evidence across large supplier networks.
 
-Our original investment case also considered the opportunity to extend Meridia's data and supply-chain solutions across commodity buyers and certification workflows.
+The same land and supply-chain information can support multiple buyers and certification workflows. That creates room to expand the service around a common foundation of verified evidence.
 
-With a beachhead market established in cocoa and coffee, there are still five remaining opportunities carved out by the EU anti-deforestation Regulation (EUDR)—soy, cattle products, wood, rubber, and palm oil. With ICE as a partner driving the adoption of these commodities into EUDR-regulated commodities trading, the market for Meridia’s solution will radically expand in the coming years. With land provenance data, they will also be able to monitor changes in land management practices that can then enable them to assist with environmental asset origination, e.g. carbon credits derived from insetting. The market timing is impeccable.
+Coffee and cocoa provide a foundation for serving additional commodities, including soy, cattle products, wood, rubber and palm oil. Land-provenance information can also support monitoring of management practices and assessment of environmental interventions. Each application expands the value of understanding the physical origin of a product.
 
 ### Unfair Advantage
 
-By focusing on land titling through their early traction and building a revenue model around it, they were able to build one of the richest datasets in existence on land ownership in developing economies, which now has a large market created for it by the EUDR.  Meridia has built an unfair advantage in this market through its years building a solution for land title in emerging markets. This was their initial product that gained traction with municipalities across Africa and Latin America, which enabled them to get one of the richest proprietary data sets in the world for origination of commodities. This was a clear benefit for municipalities who would pay for it (e.g. Kenya), as well as the landholders.
+Meridia brings years of field experience in land documentation across emerging markets. Working with landholders and municipalities creates knowledge that is difficult to assemble from remote data alone: who manages a plot, where its boundaries sit and how its records relate to activity on the ground.
 
-This rich data set is opening a massive and impactful market opportunity today. By combining publicly available geographic information system (GIS) data with Meridia’s on-the-ground primary land title (ownership), they company engaged enterprise customers in CPG and Ag Commodities with live demonstrations that proved the enterprise’s provenance of their commodities were faulty up to 80% of the time.
+Combining that primary knowledge with public geographic information gives enterprise customers a stronger basis for checking provenance. The value comes from resolving discrepancies before they undermine a sourcing or compliance decision.
 
-### Product & Roadmap
+### A foundation for broader supply-chain work
 
-Meridia has a powerful path to deliver increasing value to commodities markets, including:
+Verified land information can support several connected activities:
 
-- Supply Chain Transparency and Accountability: Traders and their customers, the buyers at large CPG must establish full traceability throughout their supply chain to ensure that their commodities are not linked to deforestation. This can involve geospatial monitoring, working with third-party auditors, or using blockchain technology for traceability.
-- Implementing and Enforcing a Zero-Deforestation Policy: Traders can create strict policies that mandate no deforestation by their suppliers. These policies should be regularly reviewed and updated.
-- Promoting Sustainable Farming Practices: Encouraging suppliers to adopt sustainable farming practices such as agroforestry or regenerative agriculture can help to reduce the impact on forests. This can be done through training programs, providing financial incentives, or offering technical assistance.
-- Engaging with Governments and Local Communities: Advocating for stricter forest protection laws and working with local communities to protect their forests can also be effective. Companies can also support initiatives aimed at providing alternative livelihoods to local communities to reduce their dependence on deforestation.
-- Monitoring and Regular Auditing: Regular audits and field surveys should be performed to ensure compliance with deforestation policies. Companies should also make use of satellite imagery and other technology to detect signs of deforestation.
-- Establishing Deforestation-Free Investment Policies: Traders can create and enforce strict investment policies that restrict financing for activities that contribute to deforestation.
+- **Sourcing:** establish the origin of goods and evaluate suppliers.
+- **Monitoring:** combine field records and satellite observations to understand changes over time.
+- **Supplier development:** identify where technical support or incentives can improve practices.
+- **Financing:** give capital providers a clearer basis for evaluating land-linked projects.
+
+Each activity creates another use for reliable evidence from the same physical supply chain.
 
 ### The Meridia Team
 
 Meridia is led by a seasoned and diverse team of experts in supply chain management, data analytics, and the regulated commodities industry. Their combined knowledge and experience are significant factors contributing to the company's innovative product development and strategic positioning in the market.
 
-[Thomas Vaassen](https://www.linkedin.com/in/thomasvaassen/), CEO of Meridia, founded Meridia seven years ago to use mobile and geospatial data to improve the lives and livelihoods of smallhold farmers. Today, the proprietary data and technology stack trained on years of field work is becoming a key tool in providing traceability and transparency, living income, and regenerative agriculture commitments in international smallholder supply chains.
+[Thomas Vaassen](https://www.linkedin.com/in/thomasvaassen/), CEO, brings a focus on using mobile and geospatial data to improve smallholder livelihoods. His experience connects field-level information with traceability, transparency and regenerative agriculture across international supply chains.
 
-In the decade prior to founding Meridian, Thomas was a leader in the entrepreneurial ecosystem globally. He was the founding Chairman of the global Impact Hub Association globally and served seven years as a managing director for Impact Hub Amsterdam. He holds an MSc in International Business from Maastricht University.
+Thomas's background includes serving as founding Chairman of the global Impact Hub Association and managing director of Impact Hub Amsterdam. He holds an MSc in International Business from Maastricht University.
 
-[Beatrice Moulianitaki](https://www.linkedin.com/in/beatrice-moulianitaki-956609/), CCO, was the Head of Sustainable SourcingHead of Sustainable Sourcing at The Hershey Company until late 2021 when she joined Meridia to lead sales into her network of CPG and agricultural commodity companies as Merida's chief commercial officer.
+[Beatrice Moulianitaki](https://www.linkedin.com/in/beatrice-moulianitaki-956609/), Chief Commercial Officer, brings sustainable-sourcing expertise from The Hershey Company and relationships across consumer-goods and agricultural commodity businesses. She understands the decisions Meridia's customers need to make.
 
-[Olivier Vernin](https://www.linkedin.com/in/olivier-vernin-7862452/),  Head of Product at Meridia, a broadly experienced software engineer for the past twenty years, Olivier was previously a lead software developer at France Telecom and at TCC - a mobile solutions company in Africa, including doing years of contract work for Orange.
+[Olivier Vernin](https://www.linkedin.com/in/olivier-vernin-7862452/), Head of Product, brings extensive software-engineering experience, including work at France Telecom and TCC, a mobile-solutions company in Africa, and projects for Orange.
 
-### Summary
+### Why we back Meridia
 
-Given the large market opportunity, the increasing need for compliance and transparency in commodity supply chains, and the strength of Meridia's team and product, we believe that investing in Meridia presents a significant opportunity. The company is positioned well for substantial growth in the coming years with a unique focus on smallholder farms and its ability to provide critical data to large commodities buyers.
+Meridia combines an essential customer need with hard-won access to the physical origin of goods. Its field knowledge, verification capabilities and buyer relationships give it a strong position in commodity supply chains.
+
+We believe that position can support a much broader role in sourcing and coordination. The better a buyer understands its suppliers and land base, the more decisions it can make with confidence.
+
+[Explore our food and agriculture portfolio]({{ '/portfolio/' | relative_url }}#food-ag).
 
 *Nothing contained herein constitutes investment, legal, tax or other advice nor is to be relied upon in making an investment or other decision. This article contains the opinions of the author, and such opinions are subject to change without notice. Furthermore, it may also include data and opinions derived from third party sources. Cerulean Ventures does not accept liability for the accuracy or completeness of any such information or opinions which can be subject to change without notice.*

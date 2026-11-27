@@ -5,40 +5,37 @@ revised: 2026-11-27
 author: Jahed Momand
 company: thallo
 sectors: [shared-layers]
-description: Our Thallo investment case focused on carbon-market infrastructure, registry connectivity and the experience of corporate buyers.
-source_period: 2022–2023
+description: Thallo connects carbon-project supply, registries and buyers through transaction infrastructure designed for business use.
 redirect_from:
   - /portfolio/cerulean-ventures-blog/embedding-climate-action-into-any-business-with-carbon-as-a-service-investing-in-thallo/
 ---
 
 Carbon markets contain many project types, registries and purchasing processes. A company seeking to participate must evaluate the underlying credits and navigate the systems used to transfer and retire them.
 
-Thallo was building infrastructure to make that work easier to integrate into business activity.
+Thallo's approach makes that work easier to integrate into business activity.
 
 ## Connect the market's records
 
-Our original investment memo described a marketplace with registry connections and an audit trail for credit retirement.
+Registry connections and an audit trail for credit retirement are central to a dependable marketplace.
 
-The integrity of those connections mattered. A credit represented in one system needed to remain consistent with the record held elsewhere. Issuance, transfer and retirement had to be coordinated so that the same underlying asset could not be counted twice.
+The integrity of those connections matters. A credit represented in one system needs to remain consistent with the record held elsewhere. Coordinating issuance, transfer and retirement protects the integrity of the underlying asset.
 
-Thallo's approach sought to reduce this complexity for buyers while giving project supply a route to market.
+Thallo's approach reduces this complexity for buyers while giving project supply a route to market.
 
-The later public investment case described this as carbon-as-a-service: infrastructure that could make environmental participation easier to embed in a business's existing products and processes.
+Carbon-as-a-service makes environmental participation easier to embed in a business's existing products and processes. The infrastructure handles the records and transactions around the customer's activity.
 
 ## Supply and distribution
 
-A marketplace needs both credible supply and customers. Our original conviction considered Thallo's relationships with credit providers alongside its ability to reach buyers.
+A marketplace needs both credible supply and customers. Thallo's relationships with credit providers and its route to buyers are complementary parts of the opportunity.
 
-The team brought experience in sustainability, enterprise sales and digital financial infrastructure. We valued that combination because the product required trust among participants with different technical and commercial backgrounds.
+The team brings experience in sustainability, enterprise sales and digital financial infrastructure. We value that combination because the product requires trust among participants with different technical and commercial backgrounds.
 
-The opportunity depended on making the purchasing experience useful to businesses that wanted environmental outcomes and clear records.
+The commercial value comes from making purchasing useful to businesses that want environmental outcomes and clear records.
 
-## The original risks
+## Why we back Thallo
 
-Registry access and the development of standards could affect the supply available through the platform. Buyer confidence in carbon markets would influence adoption.
+Carbon procurement contains repeated coordination work across separate systems. Making those connections dependable can improve transaction handling and give buyers a clearer view of what they purchase.
 
-The investment also required the team to build repeatable distribution beyond its initial relationships. Technology could improve transaction handling, while the commercial work of establishing trust remained essential.
-
-Our historical thesis was that dependable connections between projects, registries and buyers could help environmental markets function more effectively.
+Our conviction is that useful market infrastructure connects technical reliability with commercial access. Thallo addresses that combination across projects, registries and buyers.
 
 [Explore our shared infrastructure portfolio]({{ '/portfolio/' | relative_url }}#shared-layers).

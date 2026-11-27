@@ -5,7 +5,6 @@ author: Cerulean Ventures
 company: wattcarbon
 sectors: [energy, shared-layers]
 description: WattCarbon connects energy measurement, verification and transaction records for distributed decarbonization markets.
-profile_period: July 2025
 ---
 
 The value of an energy improvement depends on what changes, where it happens and when. A building that reduces consumption during a constrained hour can have a different effect from one that saves the same quantity of electricity overnight. Electrification introduces another set of questions about the fuel displaced and the electricity used in its place.
@@ -16,7 +15,7 @@ WattCarbon is building that measurement and recordkeeping infrastructure for dis
 
 ## Connect the observation to the transaction
 
-The company's July 2025 materials describe a platform that brings together energy data, measurement methods and a registry.
+WattCarbon brings together energy data, measurement methods and a registry.
 
 Measurement and verification estimate what an intervention changed relative to an appropriate baseline. The result might concern energy savings, a change in consumption timing or an associated emissions effect. The method and its assumptions determine what the result can support.
 
@@ -40,15 +39,15 @@ Energy efficiency, electrification and flexible demand have different operating 
 
 A measurement platform that works across those activities can help program managers coordinate portfolios of assets. Data integrations can make additional buildings and devices accessible; suitable analytical methods can make more of their activity measurable.
 
-This is the investment opportunity WattCarbon represents within Cerulean's portfolio: software that connects physical performance with the commercial arrangements needed to fund and reward it.
+We back WattCarbon for this opportunity: software that connects physical performance with the commercial arrangements needed to fund and reward it.
 
-The economics depend on adoption by market operators and the continued usefulness of the underlying records. A technically sound measurement system also needs participants who accept its methods and have a reason to transact on its outputs.
+Accepted measurement methods and useful records give market participants a common basis for transactions. That shared foundation can support a growing range of programs and customer relationships.
 
 ## Experience in the measurement problem
 
-The team described in the 2025 materials brought experience across energy measurement, financial software and data infrastructure.
+The team brings experience across energy measurement, financial software and data infrastructure.
 
-Co-founder McGee Young had served as CTO at Recurve and founded MeterHero and H2Oscore. Co-founder Aaron Gubin brought product and operating experience from SigFig. That combination is relevant to a business joining energy analysis with records used in financial transactions.
+Co-founder McGee Young brings experience as CTO at Recurve and founder of MeterHero and H2Oscore. Co-founder Aaron Gubin brings product and operating experience from SigFig. That combination connects energy analysis with the requirements of financial software.
 
 The broader thesis is straightforward. As more buildings and devices participate in energy markets, the work of measuring their contribution becomes infrastructure in its own right. Making that work reliable and economical can expand which interventions receive financing and which customers can participate.
 

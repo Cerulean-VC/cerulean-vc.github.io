@@ -6,27 +6,26 @@ company: empower
 sectors: [manufacturing, supply-chains]
 description: Empower's platform connects material collection, traceability and the information needed for circular supply chains.
 note_type: Company profile
-profile_period: August 2022
 ---
 
-Empower is a Fund I portfolio company whose original platform focused on the collection and traceability of plastic materials.
+Empower connects the collection and traceability of plastic materials with the needs of circular supply chains.
 
-The company's 2022 materials describe a system connecting collectors, collection centers, aggregators, recyclers and manufacturers. Recording what moves between those participants can help turn a fragmented stream of discarded material into a traceable input for production.
+Its platform connects collectors, collection centers, aggregators, recyclers and manufacturers. Recording what moves between those participants helps turn a fragmented stream of discarded material into a traceable input for production.
 
 ## Make the material flow visible
 
 A circular supply chain depends on more than the availability of a recyclable material. Buyers need information about its origin, handling and movement. Collection businesses need a way to document their work and connect with demand.
 
-Empower's approach combined digital records with incentives for collection and sorting. Participants could register material, attach tracking information and make it available to potential buyers.
+Empower's approach combines digital records with incentives for collection and sorting. Participants can register material, attach tracking information and make it available to potential buyers.
 
-The platform used cloud and blockchain components to support a shared record across organizations. Its commercial model connected software use to material tracked or sourced through the platform.
+The platform uses cloud and blockchain components to support a shared record across organizations. Its commercial model connects software use to material tracked or sourced through the platform.
 
 ## Connecting evidence with participation
 
-The usefulness of the record depended on participation at the beginning of the chain. A system could only represent collected material accurately if local operators had reasons and practical tools to provide the information.
+The usefulness of the record starts with participation at the beginning of the chain. Local operators need practical tools and an economic reason to provide accurate information.
 
-Empower's original product brought that field-level work together with the requirements of downstream buyers. The company materials also described ambitions to expand the approach into additional materials and financial services.
+Empower brings that field-level work together with the requirements of downstream buyers. Material records become more useful when they support sourcing, quality assessment and the coordination of collection and recycling.
 
-Those expansion plans were forward-looking. This profile records the platform described in the original investor materials and its place in our portfolio's interest in traceable physical supply chains.
+The commercial opportunity grows from that connection. Better information makes recovered materials easier to evaluate and purchase, while stronger access to demand gives collectors and recyclers a reason to participate.
 
 [Explore our supply-chain investments]({{ '/portfolio/' | relative_url }}#supply-chains).

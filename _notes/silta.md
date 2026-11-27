@@ -4,38 +4,35 @@ date: 2022-09-01
 author: Cerulean Ventures
 company: silta
 sectors: [shared-layers]
-description: Silta's original investment thesis focused on reducing the coordination and diligence costs of financing green infrastructure.
-source_period: Q3 2022
+description: Silta's investment proposition connects shared diligence, financing and monitoring to improve access to capital for green infrastructure.
 ---
 
 Infrastructure projects require extensive coordination before construction begins. Developers, lenders, legal advisers and technical specialists need to evaluate a project and agree on how it will be financed and monitored.
 
 For smaller projects, the cost and duration of that work can make financing difficult to arrange.
 
-Silta's original proposition was to improve the process through shared diligence, a financing marketplace and ongoing project monitoring.
+Silta's proposition improves the process through shared diligence, a financing marketplace and ongoing project monitoring.
 
 ## A common starting point for lenders
 
-The team developed the Silta Score as a framework for assessing a project's financial, structural and environmental characteristics. The aim was to give potential lenders a useful basis for evaluating opportunities.
+The Silta Score provides a framework for assessing a project's financial, structural and environmental characteristics. A common assessment gives potential lenders a useful basis for evaluating opportunities.
 
-A marketplace would connect borrowers with financing partners, while monitoring would follow a project through development and operation.
+A financing marketplace connects borrowers with potential partners, while project monitoring provides evidence through development and operation.
 
-The distinction between those functions was important. Silta's original approach relied on financing partners to provide capital. Its own work centered on assessment, coordination and evidence.
+The division of work is clear: financing partners provide capital; assessment, coordination and evidence make the opportunity easier to evaluate and manage.
 
-## Why we invested
+## Why we back Silta
 
-Our thesis focused on the transaction costs of project finance. A project could be worthwhile and still struggle to absorb the time and expense of a conventional financing process.
+Our conviction centers on the transaction costs of project finance. A worthwhile project can struggle to absorb the time and expense of a conventional financing process.
 
-We saw an opportunity to use software and distributed participation to make expert work more accessible. Professionals would continue to evaluate projects, with a shared process making their information easier to use across the parties involved.
+We see an opportunity to use software and distributed participation to make expert work more accessible. A shared process makes professional assessments easier to use across the parties involved.
 
-The founders brought experience in infrastructure development and project finance, including work in Southeast Asia. That operating knowledge gave the proposed system a grounding in the actual requirements of borrowers and lenders.
+The founders bring experience in infrastructure development and project finance, including work in Southeast Asia. That operating knowledge grounds the approach in the actual requirements of borrowers and lenders.
 
-## The coordination hypothesis
+## Make expert work reusable
 
-The original thesis post explored how digital records, scoring and a network of qualified participants could support this process. It also considered connections to both conventional lenders and decentralized financial systems.
+Digital records, scoring and a network of qualified participants can reduce duplicated work. A shared foundation helps specialists focus their judgment on the characteristics that make each project different.
 
-The investment depended on enough participants trusting and using the shared infrastructure. Standardizing part of the work would need to preserve the judgment required for projects with different technologies, locations and risks.
+We believe software can expand access to infrastructure finance by improving the economics of this coordination. Silta connects specialist expertise with consequential physical-world decisions.
 
-Silta expressed an early version of a recurring Cerulean interest: software that helps specialists coordinate more effectively around consequential physical-world decisions.
-
-[Read our current thesis]({{ '/thesis/' | relative_url }}).
+[Read our thesis]({{ '/thesis/' | relative_url }}).
