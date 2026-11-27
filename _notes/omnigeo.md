@@ -1,5 +1,7 @@
 ---
 title: "Environmental Evidence for Supply Chains: Investing in OmniGeo"
+seo_title: "OmniGeo: Environmental Supply Chain Data"
+last_modified_at: 2026-11-27
 date: 2022-11-02
 author: Cerulean Ventures
 company: omnigeo

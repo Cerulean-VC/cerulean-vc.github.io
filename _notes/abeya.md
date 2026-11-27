@@ -1,5 +1,7 @@
 ---
 title: "Building From the Farmer Out: Investing in Abeya"
+seo_title: "Abeya: Farmer-Led Trade"
+last_modified_at: 2026-11-27
 date: 2024-12-11
 author: Cerulean Ventures
 company: abeya

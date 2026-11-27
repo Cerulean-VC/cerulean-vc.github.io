@@ -1,5 +1,7 @@
 ---
 title: "Software for Solar Operators: Investing in Popular Power"
+seo_title: "Popular Power: Solar Operations Software"
+last_modified_at: 2026-11-27
 date: 2024-05-15
 author: Cerulean Ventures
 company: popular-power

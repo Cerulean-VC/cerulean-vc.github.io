@@ -1,5 +1,7 @@
 ---
 title: "Infrastructure for Cooperative Finance: Investing in Informal Systems"
+seo_title: "Informal Systems: Cooperative Finance"
+last_modified_at: 2026-11-27
 date: 2023-05-08
 author: Cerulean Ventures
 company: informal-systems

@@ -1,5 +1,7 @@
 ---
 title: "Making Industrial Data Useful: Investing in 4Sight Labs"
+seo_title: "4Sight Labs: Industrial AI"
+last_modified_at: 2026-11-27
 date: 2026-06-19
 author: Cerulean Ventures
 company: 4sight-labs

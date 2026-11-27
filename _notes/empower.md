@@ -1,5 +1,7 @@
 ---
 title: "Digital Records for Circular Materials: Empower"
+seo_title: "Empower: Circular Supply Chains"
+last_modified_at: 2026-11-27
 date: 2023-03-10
 author: Cerulean Ventures
 company: empower

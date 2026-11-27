@@ -1,5 +1,7 @@
 ---
 title: "Measuring the Value of Distributed Energy: Investing in WattCarbon"
+seo_title: "WattCarbon: Energy Measurement"
+last_modified_at: 2026-11-27
 date: 2025-07-02
 author: Cerulean Ventures
 company: wattcarbon

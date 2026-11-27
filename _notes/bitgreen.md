@@ -1,5 +1,7 @@
 ---
 title: "Financial Infrastructure for Decarbonization: Investing in Bitgreen"
+seo_title: "Bitgreen: Renewable Energy Finance"
+last_modified_at: 2026-11-27
 date: 2024-05-15
 author: Cerulean Ventures
 company: bitgreen

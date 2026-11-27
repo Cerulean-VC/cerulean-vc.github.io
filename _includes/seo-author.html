@@ -1,0 +1,9 @@
+{%- assign author_name = include.name | strip -%}
+{%- if author_name == site.title -%}
+{"@type":"Organization","@id":{{ seo_organization_id | jsonify }},"name":{{ site.title | jsonify }},"url":{{ seo_home | jsonify }}}
+{%- else -%}
+{%- assign author_slug = author_name | slugify -%}
+{%- assign author_url = '/team/#' | append: author_slug | absolute_url -%}
+{%- assign author_profile = site.data.team.partners | where: 'name', author_name | first -%}
+{"@type":"Person","@id":{{ author_url | jsonify }},"name":{{ author_name | jsonify }},"url":{{ author_url | jsonify }}{% if author_profile.linkedin %},"sameAs":[{{ author_profile.linkedin | jsonify }}]{% endif %}}
+{%- endif -%}

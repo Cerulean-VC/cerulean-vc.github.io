@@ -1,5 +1,7 @@
 ---
 title: "Working Capital for Climate Entrepreneurs: Investing in Enduring Planet"
+seo_title: "Enduring Planet: Climate Working Capital"
+last_modified_at: 2026-11-27
 date: 2024-02-28
 author: Cerulean Ventures
 company: enduring-planet

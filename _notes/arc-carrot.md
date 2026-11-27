@@ -1,5 +1,7 @@
 ---
 title: "Financing Decarbonization Through Procurement: Investing in ARC"
+seo_title: "ARC: Supplier Decarbonization"
+last_modified_at: 2026-11-27
 date: 2024-06-24
 author: Cerulean Ventures
 company: arc-carrot

@@ -1,5 +1,7 @@
 ---
 title: "Turning Geospatial Analysis Into Workflows: Investing in Gazelle"
+seo_title: "Gazelle: Geospatial Data Workflows"
+last_modified_at: 2026-11-27
 date: 2024-05-23
 author: Cerulean Ventures
 company: gazelle

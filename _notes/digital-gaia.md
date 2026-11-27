@@ -1,5 +1,7 @@
 ---
 title: "Ecological Intelligence for Land Stewards: Our Digital Gaia Investment"
+seo_title: "Digital Gaia: Ecological Intelligence"
+last_modified_at: 2026-11-27
 date: 2022-10-12
 author: Cerulean Ventures
 company: digital-gaia

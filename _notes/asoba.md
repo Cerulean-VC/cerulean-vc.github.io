@@ -1,6 +1,8 @@
 ---
 revised: 2026-11-27
 title: "Powering Distributed Energy in Africa: Investing in Asoba"
+seo_title: "Asoba: Distributed Energy in Africa"
+last_modified_at: 2026-11-27
 date: 2024-05-15
 author: Jahed Momand & Matthew Stotts
 company: asoba
@@ -17,7 +19,7 @@ Distributed generation creates a coordination opportunity. Solar installations a
 
 We see a large opportunity across virtual power plants, distributed energy resources and the financial infrastructure that supports their adoption. Software can help African energy markets make better use of local generation while expanding access to dependable electricity.
 
-### Why we back Asoba
+## Why we back Asoba
 
 **Product-Market Fit:** Asoba has built a critical solution for SSA’s rapid expansion of renewable energy and has the potential to become a driving force in decentralized renewable energy for developing and emerging markets.
 
@@ -27,7 +29,7 @@ We see a large opportunity across virtual power plants, distributed energy resou
 
 **Experienced and Innovative Leadership Team:** Zimbabwe-born, American CEO, Shingai Samudzi, has a strong technical product and management background through roles as Product Development for Machine Learning/AI Ops at Google and Commercial Solar Go-To-Market experience at Lumen Energy. He’s built a hyper-efficient operations team in South Africa and has senior executives on the continent as well as strong strategic channel partnerships with local technology vendors in the energy sector.
 
-### An operating position in the energy system
+## An operating position in the energy system
 
 Virtual power plants bring together software, physical assets and market participation. The company that connects these pieces can earn a durable role in the customer's energy operations.
 

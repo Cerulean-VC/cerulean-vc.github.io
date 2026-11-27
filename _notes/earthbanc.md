@@ -1,6 +1,8 @@
 ---
 revised: 2026-11-27
 title: "A Full-Stack Approach to the Nature-Based Carbon Economy: Investing in Earthbanc"
+seo_title: "Earthbanc: Nature-Based Carbon Finance"
+last_modified_at: 2026-11-27
 date: 2021-11-01
 author: Jahed Momand & Matthew Stotts
 company: earthbanc

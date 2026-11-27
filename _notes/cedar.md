@@ -1,5 +1,7 @@
 ---
 title: "Enabling Climate Finance at Scale: Investing in Cedar"
+seo_title: "Cedar: Environmental Asset Markets"
+last_modified_at: 2026-11-27
 date: 2023-06-16
 revised: 2026-11-27
 author: Jahed Momand & Matthew Stotts

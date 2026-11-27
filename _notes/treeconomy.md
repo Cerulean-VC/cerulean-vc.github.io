@@ -1,5 +1,7 @@
 ---
 title: "Connecting Nature Monitoring and Finance: Investing in Treeconomy"
+seo_title: "Treeconomy: Nature Monitoring and Finance"
+last_modified_at: 2026-11-27
 date: 2024-12-16
 author: Cerulean Ventures
 company: treeconomy

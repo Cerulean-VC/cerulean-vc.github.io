@@ -1,5 +1,7 @@
 ---
 title: "Connecting Environmental Action to Commerce: Investing in Ecodrive"
+seo_title: "Ecodrive: Environmental Action in Trade"
+last_modified_at: 2026-11-27
 date: 2023-11-01
 author: Cerulean Ventures
 company: ecodrive

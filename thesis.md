@@ -1,8 +1,10 @@
 ---
 layout: thesis
 title: Software is coming for the rest of the economy.
+seo_title: AI and Open-Source Investment Thesis
 permalink: /thesis/
 description: Cerulean backs founders using AI and open-source infrastructure to expand software into the services and operations that run the physical economy.
+last_modified_at: 2026-11-27
 version: 4
 version_date: November 2026
 lede: Cerulean backs founders using AI to expand software into the services and operations that run the physical economy. Open-source models and scientific tools, shared data and standards, and deep industry knowledge give small teams the foundations to understand these systems, perform more of their work and build larger businesses.

@@ -1,0 +1,68 @@
+{%- assign schema_type = 'WebPage' -%}
+{%- if seo_is_note -%}
+  {%- assign schema_type = 'BlogPosting' -%}
+{%- elsif page.url == '/team/' -%}
+  {%- assign schema_type = 'AboutPage' -%}
+{%- elsif page.url == '/portfolio/' or page.url == '/writing/' -%}
+  {%- assign schema_type = 'CollectionPage' -%}
+{%- endif -%}
+{%- capture structured_data -%}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": {{ seo_organization_id | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "url": {{ seo_home | jsonify }},
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ site.logo | absolute_url | jsonify }}
+      },
+      "sameAs": {{ site.social.links | jsonify }}
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ seo_website_id | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "url": {{ seo_home | jsonify }},
+      "inLanguage": {{ site.lang | jsonify }},
+      "publisher": {"@id": {{ seo_organization_id | jsonify }}}
+    },
+    {
+      "@type": {{ schema_type | jsonify }},
+      "@id": {{ seo_canonical | append: '#content' | jsonify }},
+      "url": {{ seo_canonical | jsonify }},
+      "name": {{ seo_headline | jsonify }},
+      "description": {{ seo_description | jsonify }},
+      "inLanguage": {{ site.lang | jsonify }},
+      "image": {{ seo_image | jsonify }},
+      "isPartOf": {"@id": {{ seo_website_id | jsonify }}},
+      "publisher": {"@id": {{ seo_organization_id | jsonify }}}
+      {% if page.last_modified_at %},
+      "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}
+      {% endif %}
+      {% if seo_is_note %},
+      "headline": {{ page.title | jsonify }},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "mainEntityOfPage": {"@type":"WebPage","@id":{{ seo_canonical | jsonify }}},
+      "author": [
+        {% assign note_authors = page.author | split: ' & ' %}
+        {% for name in note_authors %}
+          {% include seo-author.html name=name %}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+      {% elsif page.url == '/team/' %},
+      "mainEntity": [
+        {% for partner in site.data.team.partners %}
+          {% include seo-author.html name=partner.name %}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+      {% endif %}
+    }
+  ]
+}
+{%- endcapture -%}
+<script type="application/ld+json">
+{{ structured_data | replace: '<', '\u003c' | replace: '>', '\u003e' | replace: '&', '\u0026' }}
+</script>

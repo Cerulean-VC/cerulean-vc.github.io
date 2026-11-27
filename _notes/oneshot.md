@@ -1,5 +1,7 @@
 ---
 title: "Opening the Infrastructure of Carbon Markets: Investing in OneShot"
+seo_title: "OneShot: Open Carbon Infrastructure"
+last_modified_at: 2026-11-27
 date: 2024-12-19
 author: Cerulean Ventures
 company: oneshot

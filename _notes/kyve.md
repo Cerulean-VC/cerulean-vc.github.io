@@ -1,5 +1,7 @@
 ---
 title: "A Reliable Historical Data Layer: Investing in KYVE Network"
+seo_title: "KYVE Network: Verified Historical Data"
+last_modified_at: 2026-11-27
 date: 2022-07-01
 revised: 2026-11-27
 author: Matthew Stotts & Jahed Momand

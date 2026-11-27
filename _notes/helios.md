@@ -1,5 +1,7 @@
 ---
 title: "Financing Distributed Solar: Investing in Helios"
+seo_title: "Helios: Financing Distributed Solar"
+last_modified_at: 2026-11-27
 date: 2024-05-15
 author: Cerulean Ventures
 company: helios

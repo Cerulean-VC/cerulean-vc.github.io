@@ -2,10 +2,13 @@
 # Builds on GitHub Pages with the default Jekyll build. See README.md.
 
 title: Cerulean Ventures
-description: Cerulean is a global pre-seed venture firm backing founders using AI and open-source infrastructure to expand software into the services and operations of the physical economy.
+description: Cerulean backs pre-seed founders using AI and open-source infrastructure to transform energy, food, supply chains, manufacturing and oceans.
 lang: en
+locale: en_US
+timezone: UTC
 logo: /assets/img/logo.png
 image: /assets/img/og.png
+image_alt: Cerulean Ventures, pre-seed investing in AI for the physical economy
 
 url: https://cerulean.vc
 tagline: Pre-seed VC for AI in the physical economy
@@ -27,7 +30,6 @@ founder_form: https://ceruleanvc.typeform.com/to/CKUox35J
 investor_form: https://ceruleanvc.typeform.com/to/IbuCqVOw
 
 plugins:
-  - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-redirect-from
 
@@ -59,3 +61,4 @@ exclude:
   - Gemfile.lock
   - vendor
   - .github
+  - scripts

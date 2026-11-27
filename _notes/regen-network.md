@@ -1,5 +1,7 @@
 ---
 title: "Infrastructure for Ecological Assets: Regen Network"
+seo_title: "Regen Network: Ecological Assets"
+last_modified_at: 2026-11-27
 date: 2022-11-15
 author: Cerulean Ventures
 company: regen-network

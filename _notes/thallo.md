@@ -1,5 +1,7 @@
 ---
 title: "Embedding Climate Action Into Business: Investing in Thallo"
+seo_title: "Thallo: Carbon Market Infrastructure"
+last_modified_at: 2026-11-27
 date: 2022-11-04
 revised: 2026-11-27
 author: Jahed Momand

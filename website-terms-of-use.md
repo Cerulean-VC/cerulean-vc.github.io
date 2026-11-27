@@ -1,9 +1,11 @@
 ---
 layout: page
 title: Website terms of use
+seo_title: Website Terms of Use
 permalink: /website-terms-of-use/
 prose_class: legal
-description: The terms that govern use of the Cerulean Ventures website.
+description: Review the terms governing use of the Cerulean Ventures website, including intellectual property, external links and limitations of liability.
+last_modified_at: 2026-11-27
 ---
 
 Access to the Website is conditioned on these terms of use (the “Terms of Use”), which you are hereby deemed to have accepted.

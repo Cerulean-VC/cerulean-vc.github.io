@@ -1,5 +1,7 @@
 ---
 title: "Realigning Incentives in Global Supply Chains: Investing in CommonShare"
+seo_title: "CommonShare: Supply Chain Traceability"
+last_modified_at: 2026-11-27
 date: 2022-11-23
 author: Jahed Momand & Matthew Stotts
 company: commonshare

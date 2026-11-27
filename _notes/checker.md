@@ -1,5 +1,7 @@
 ---
 title: "Connecting Capital Markets to Tokenized Assets: Investing in Checker"
+seo_title: "Checker: Tokenized Asset Infrastructure"
+last_modified_at: 2026-11-27
 date: 2024-01-23
 author: Cerulean Ventures
 company: checker

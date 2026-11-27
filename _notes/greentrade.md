@@ -1,5 +1,7 @@
 ---
 title: "Sourcing and Financing Carbon Projects: GreenTrade"
+seo_title: "GreenTrade: Carbon Project Finance"
+last_modified_at: 2026-11-27
 date: 2022-06-30
 author: Cerulean Ventures
 company: greentrade

@@ -1,5 +1,7 @@
 ---
 title: "Identity and Access to Credit: Investing in Masa Finance"
+seo_title: "Masa Finance: Identity and Credit"
+last_modified_at: 2026-11-27
 date: 2022-12-14
 revised: 2026-11-27
 author: Jahed Momand & Matthew Stotts

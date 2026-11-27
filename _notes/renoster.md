@@ -1,5 +1,7 @@
 ---
 title: Enabling Deep Transparency in Carbon Markets - Investing in Renoster
+seo_title: "Renoster: Carbon Market Transparency"
+last_modified_at: 2026-11-27
 date: 2023-04-26
 author: Jahed Momand
 company: renoster

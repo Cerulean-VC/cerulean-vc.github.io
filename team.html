@@ -1,8 +1,10 @@
 ---
 layout: default
 title: Team
+seo_title: Team, Partners and Advisors
 permalink: /team/
-description: Cerulean's partners and advisory board.
+description: Meet Cerulean's general partners, Jahed Momand and Matthew Stotts, and the advisors supporting our global pre-seed investment strategy.
+last_modified_at: 2026-11-27
 ---
 <div class="page-head">
   <h1 class="page-title">Team</h1>
@@ -11,7 +13,7 @@ description: Cerulean's partners and advisory board.
 
 <section class="partners" aria-label="Partners">
   {%- for p in site.data.team.partners %}
-  <article class="partner">
+  <article class="partner" id="{{ p.name | slugify }}">
     <img src="{{ '/assets/img/team/' | append: p.photo | relative_url }}" alt="{{ p.name }}" width="120" height="120" loading="lazy">
     <h2>{{ p.name }}</h2>
     <div class="role">{{ p.title }}</div>

@@ -1,9 +1,11 @@
 ---
 layout: page
 title: Important disclosures
+seo_title: Important Disclosures
 permalink: /important-disclosures/
 prose_class: legal
-description: Important disclosures about Cerulean Ventures and this website.
+description: Read Cerulean Ventures' disclosures on website information, investment advice, securities offerings and the presentation of portfolio investments.
+last_modified_at: 2026-11-27
 ---
 
 This website (the “Website”) is intended solely to provide general information about Cerulean Ventures LLC (together with its affiliates, RCE GP LLC, Regen Cosmos Ecosystem Fund LP, “Cerulean”, “we,” “our,” or “us”), its services to entrepreneurs and management teams, and its personnel.

@@ -1,5 +1,7 @@
 ---
 title: "Renewable-Energy Market Infrastructure: Jasmine Energy"
+seo_title: "Jasmine Energy: Renewable Energy Markets"
+last_modified_at: 2026-11-27
 date: 2022-09-16
 author: Cerulean Ventures
 company: jasmine-energy

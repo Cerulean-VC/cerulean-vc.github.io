@@ -1,5 +1,7 @@
 ---
 title: "Making Grid Expertise Repeatable: Investing in Piq Energy"
+seo_title: "Piq Energy: Grid Analysis Software"
+last_modified_at: 2026-11-27
 date: 2024-11-26
 author: Cerulean Ventures
 company: piq-energy

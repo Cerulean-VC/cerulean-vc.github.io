@@ -1,5 +1,7 @@
 ---
 title: "A Bridge to Green Infrastructure: Investing in Silta"
+seo_title: "Silta: Green Infrastructure Finance"
+last_modified_at: 2026-11-27
 date: 2022-09-01
 author: Cerulean Ventures
 company: silta

@@ -1,5 +1,7 @@
 ---
 title: "Decarbonizing Compute With Institutional Finance: Investing in SBP"
+seo_title: "Sustainable Bitcoin Protocol: Clean Energy"
+last_modified_at: 2026-11-27
 date: 2023-10-31
 revised: 2026-11-27
 author: Jahed Momand & Matthew Stotts

@@ -1,5 +1,7 @@
 ---
 title: "Building More Durable Token Liquidity: Investing in Exchequer"
+seo_title: "Exchequer: Token Liquidity"
+last_modified_at: 2026-11-27
 date: 2024-01-23
 author: Cerulean Ventures
 company: exchequer

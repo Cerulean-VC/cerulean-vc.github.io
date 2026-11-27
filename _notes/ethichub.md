@@ -1,5 +1,7 @@
 ---
 title: "Financing Coffee Farms, Growing Equity: Investing in EthicHub"
+seo_title: "EthicHub: Financing Coffee Farmers"
+last_modified_at: 2026-11-27
 date: 2022-08-02
 author: Matthew Stotts
 company: ethichub

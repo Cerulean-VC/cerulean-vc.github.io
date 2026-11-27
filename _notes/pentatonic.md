@@ -1,5 +1,7 @@
 ---
 title: "Managing Materials Across Their Lifecycle: Investing in Pentatonic"
+seo_title: "Pentatonic: Circular Materials Software"
+last_modified_at: 2026-11-27
 date: 2024-03-13
 author: Cerulean Ventures
 company: pentatonic

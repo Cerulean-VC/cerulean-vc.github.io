@@ -1,5 +1,7 @@
 ---
 title: "Evidence and Markets for Carbon Removal: Our Covalent Investment"
+seo_title: "Covalent: Carbon Removal Markets"
+last_modified_at: 2026-11-27
 date: 2022-10-26
 author: Cerulean Ventures
 company: covalent

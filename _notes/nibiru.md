@@ -1,5 +1,7 @@
 ---
 title: "Financial Infrastructure Across Networks: Investing in Nibiru"
+seo_title: "Nibiru: Cross-Network Finance"
+last_modified_at: 2026-11-27
 date: 2022-11-20
 revised: 2026-11-27
 author: Jahed Momand & Matthew Stotts

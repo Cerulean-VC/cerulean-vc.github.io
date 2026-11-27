@@ -1,6 +1,8 @@
 ---
 revised: 2026-11-27
 title: "Connecting Supply-Chain Intelligence With Action: Investing in Epoch"
+seo_title: "Epoch: Supply Chain Intelligence"
+last_modified_at: 2026-11-27
 date: 2024-02-08
 author: Jahed Momand & Matthew Stotts
 company: epoch

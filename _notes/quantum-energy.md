@@ -1,5 +1,7 @@
 ---
 title: "Optimizing Energy Allocation and Purchase Decisions: Investing in Quantum Energy"
+seo_title: "Quantum Energy: Energy Procurement"
+last_modified_at: 2026-11-27
 date: 2022-12-08
 author: Jahed Momand & Matthew Stotts
 company: quantum-energy
