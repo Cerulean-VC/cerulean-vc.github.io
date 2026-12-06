@@ -47,7 +47,7 @@ advisors:
     linkedin: https://www.linkedin.com/in/reinsberg/
 
   - name: Philipp Unterbrunner
-    role: Co-founder and former CTO, Observe (acquired by Snowflake); founding engineer, Snowflake
+    role: Co-founder and former CTO, Observe (<a href="https://techcrunch.com/2026/01/08/snowflake-announces-its-intent-to-buy-observability-platform-observe/">acquired by Snowflake</a>); founding engineer, Snowflake
     focus: Data infrastructure and engineering leadership
     photo: philipp-unterbrunner.webp
     linkedin: https://www.linkedin.com/in/philippu/
