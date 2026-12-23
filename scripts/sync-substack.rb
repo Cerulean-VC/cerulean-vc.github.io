@@ -26,9 +26,9 @@ module SubstackSync
 
   module_function
 
-  def load_config(path)
-    raw = YAML.safe_load(File.read(path), permitted_classes: [Date, Time])
-    raise Error, "Invalid sync config: #{path}" unless raw.is_a?(Hash)
+  def parse_config(text)
+    raw = YAML.safe_load(text, permitted_classes: [Date, Time])
+    raise Error, "Invalid sync config" unless raw.is_a?(Hash)
 
     {
       feed_url: raw.fetch("feed_url").to_s.strip,
@@ -158,7 +158,7 @@ module SubstackSync
 
     item_nodes.map do |node|
       {
-        title: clean_text(node.at_xpath("title")&.text),
+        raw_title: node.at_xpath("title")&.text.to_s,
         raw_url: node.at_xpath("link")&.text.to_s.strip,
         raw_date: node.at_xpath("pubDate")&.text.to_s.strip,
         raw_dek: node.at_xpath("description")&.text.to_s
@@ -166,6 +166,43 @@ module SubstackSync
     end
   rescue Nokogiri::XML::SyntaxError => e
     raise FeedError, "Malformed feed XML: #{e.message}"
+  end
+
+  # Items sent by scripts/dispatch-sync.rb: a JSON list of parse_feed hashes.
+  def parse_items(json_text)
+    items = JSON.parse(json_text)
+    raise FeedError, "Items must be a JSON list of objects" unless items.is_a?(Array) && items.all? { |i| i.is_a?(Hash) }
+
+    items.map do |item|
+      %w[raw_title raw_url raw_date raw_dek].map { |key| [key.to_sym, item[key].to_s] }.to_h
+    end
+  rescue JSON::ParserError
+    raise FeedError, "Items are not valid JSON"
+  end
+
+  def existing_url_set(items, allowed_host:)
+    items.map { |item| item.is_a?(Hash) && item["url"] ? normalize_url(item["url"], allowed_host: allowed_host) : nil }
+         .compact.to_set
+  end
+
+  def skip_url_set(config)
+    config[:skip_urls].map do |raw_skip|
+      normalize_url(raw_skip, allowed_host: config[:allowed_host]) ||
+        raise(Error, "Invalid skip_urls entry in config: #{raw_skip}")
+    end.to_set
+  end
+
+  # Items the site doesn't have yet. Invalid ones are kept so the sync can reject them visibly.
+  def pending_items(feed_items, config:, existing_raw:)
+    existing = YAML.safe_load(existing_raw, permitted_classes: [Date, Time])
+    raise Error, "_data/writing.yml must be a YAML list" unless existing.is_a?(Array)
+
+    known = existing_url_set(existing, allowed_host: config[:allowed_host]) | skip_url_set(config)
+    feed_items.reject do |item|
+      published_at = parse_pub_date(item[:raw_date])
+      (published_at && published_at <= config[:cutoff_time]) ||
+        known.include?(normalize_url(item[:raw_url], allowed_host: config[:allowed_host]))
+    end
   end
 
   def format_entry(entry)
@@ -213,6 +250,7 @@ module SubstackSync
     root:,
     config_path: nil,
     feed_xml: nil,
+    feed_items: nil,
     restricted_terms: nil,
     dry_run: false,
     today: Date.today,
@@ -223,7 +261,7 @@ module SubstackSync
     writing_yml_path = File.join(root, "_data", "writing.yml")
     writing_html_path = File.join(root, "writing.html")
 
-    config = load_config(config_file)
+    config = parse_config(File.read(config_file, encoding: "UTF-8"))
     terms = restricted_terms.nil? ? parse_restricted_terms(ENV["RESTRICTED_TERMS"]) : Array(restricted_terms)
     patterns = compile_restricted_patterns(terms)
 
@@ -231,24 +269,10 @@ module SubstackSync
     existing_items = YAML.safe_load(existing_raw, permitted_classes: [Date, Time]) || []
     raise Error, "_data/writing.yml must be a YAML list" unless existing_items.is_a?(Array)
 
-    existing_urls = Set.new
-    existing_items.each do |item|
-      next unless item.is_a?(Hash) && item["url"]
+    existing_urls = existing_url_set(existing_items, allowed_host: config[:allowed_host])
+    skip_urls = skip_url_set(config)
 
-      norm = normalize_url(item["url"], allowed_host: config[:allowed_host])
-      existing_urls.add(norm) if norm
-    end
-
-    skip_urls = Set.new
-    config[:skip_urls].each do |raw_skip|
-      norm = normalize_url(raw_skip, allowed_host: config[:allowed_host])
-      raise Error, "Invalid skip_urls entry in config: #{raw_skip}" unless norm
-
-      skip_urls.add(norm)
-    end
-
-    raw_xml = feed_xml.nil? ? fetch_feed(config[:feed_url], allowed_host: config[:allowed_host]) : feed_xml
-    feed_items = parse_feed(raw_xml)
+    feed_items ||= parse_feed(feed_xml || fetch_feed(config[:feed_url], allowed_host: config[:allowed_host]))
 
     candidates = []
     held = []
@@ -276,7 +300,7 @@ module SubstackSync
 
       seen_in_feed.add(url)
 
-      title = item[:title]
+      title = clean_text(item[:raw_title])
       if title.empty?
         rejected << { reason: "empty_title", date: published_at.strftime("%Y-%m-%d") }
         err.puts "REJECT: 1 feed item had an empty title (published #{published_at.strftime('%Y-%m-%d')} UTC) and was rejected."
@@ -353,6 +377,7 @@ if __FILE__ == $PROGRAM_NAME
     root: File.expand_path("..", __dir__),
     config_path: nil,
     feed_file: nil,
+    items_file: nil,
     summary_file: nil,
     dry_run: false,
     today: Time.now.utc.to_date
@@ -363,6 +388,7 @@ if __FILE__ == $PROGRAM_NAME
     opts.on("--root DIR", "Site root directory") { |v| options[:root] = File.expand_path(v) }
     opts.on("--config FILE", "Path to substack-sync.yml") { |v| options[:config_path] = File.expand_path(v) }
     opts.on("--feed-file FILE", "Read RSS XML from a local file instead of fetching") { |v| options[:feed_file] = File.expand_path(v) }
+    opts.on("--items-file FILE", "Read items sent by dispatch-sync.rb instead of fetching") { |v| options[:items_file] = File.expand_path(v) }
     opts.on("--summary-file FILE", "Write JSON summary to FILE") { |v| options[:summary_file] = File.expand_path(v) }
     opts.on("--today YYYY-MM-DD", "Override UTC date for writing.html last_modified_at") { |v| options[:today] = Date.iso8601(v) }
     opts.on("--dry-run", "Preview additions without modifying files") { options[:dry_run] = true }
@@ -374,10 +400,12 @@ if __FILE__ == $PROGRAM_NAME
     end
 
     feed_xml = options[:feed_file] ? File.read(options[:feed_file], encoding: "UTF-8") : nil
+    feed_items = options[:items_file] ? SubstackSync.parse_items(File.read(options[:items_file], encoding: "UTF-8")) : nil
     result = SubstackSync.sync(
       root: options[:root],
       config_path: options[:config_path],
       feed_xml: feed_xml,
+      feed_items: feed_items,
       dry_run: options[:dry_run],
       today: options[:today]
     )

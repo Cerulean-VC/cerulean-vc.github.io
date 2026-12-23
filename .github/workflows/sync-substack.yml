@@ -1,11 +1,13 @@
 name: Sync Substack to Writing
 
 on:
-  schedule:
-    # Weekly on Thursdays at 09:17 UTC (after typical Monday–Wednesday launches).
-    - cron: "17 9 * * 4"
+  # Substack blocks GitHub's servers, so scripts/dispatch-sync.rb reads the feed elsewhere and starts this.
   workflow_dispatch:
     inputs:
+      items_json:
+        description: "New feed items, filled in by scripts/dispatch-sync.rb"
+        type: string
+        required: true
       dry_run:
         description: "Preview additions without committing or rebuilding"
         type: boolean
@@ -34,13 +36,15 @@ jobs:
           ruby-version: "3.3"
           bundler-cache: true
 
-      - name: Sync Substack RSS feed
+      - name: Sync Substack feed items
         id: sync
         env:
           RESTRICTED_TERMS: ${{ secrets.RESTRICTED_TERMS }}
           DRY_RUN: ${{ inputs.dry_run == true && 'true' || 'false' }}
         run: |
-          ARGS=(--summary-file "${RUNNER_TEMP}/sync-summary.json")
+          # Read from the event file: passing items through env would print held posts in the public log.
+          jq -er '.inputs.items_json' "$GITHUB_EVENT_PATH" > "${RUNNER_TEMP}/items.json"
+          ARGS=(--items-file "${RUNNER_TEMP}/items.json" --summary-file "${RUNNER_TEMP}/sync-summary.json")
           if [[ "$DRY_RUN" == "true" ]]; then
             ARGS+=(--dry-run)
           fi

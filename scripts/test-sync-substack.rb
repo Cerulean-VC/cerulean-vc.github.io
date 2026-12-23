@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 # Automated verification suite for Substack -> Writing sync (spec tests 1–18, plus the
-# missing-secret check).
+# missing-secret check and the dispatch-sync.rb handoff).
 # Run from the site root:
 #   bundle exec ruby scripts/test-sync-substack.rb
 
@@ -582,6 +582,109 @@ test(19, "Missing or empty restricted-name secret: sync refuses to run") do
 
     _out, err, status = run_cmd(cmd, chdir: SITE_ROOT, env: { "RESTRICTED_TERMS" => "RedactedPharmaExample" })
     assert(status.success?, "clean post syncs once the secret is present: #{err}")
+  end
+end
+
+# --- Handoff tests (20-22) ---
+
+HANDOFF_POST = {
+  title: "Q&amp;A: Who Pays? 🚀", url: "https://ceruleanventures.substack.com/p/who-pays",
+  pub_date: "Tue, 29 Dec 2026 12:00:00 GMT", dek: "Shows &amp;lt;b&amp;gt; literally."
+}.freeze
+HANDOFF_OLD_POST = {
+  title: "Where Do You Put the Robot?", url: "https://ceruleanventures.substack.com/p/where-do-you-put-the-robot",
+  pub_date: "Mon, 21 Dec 2026 18:32:28 GMT", dek: "Existing"
+}.freeze
+
+# Runs dispatch-sync.rb against a stand-in gh that serves the fixture and records the payload.
+def run_dispatch(dir, posts, *flags, watch_exit: 0)
+  bin = File.join(dir, "bin")
+  FileUtils.mkdir_p(bin)
+  File.write(File.join(bin, "gh"), <<~SH)
+    #!/bin/sh
+    case "$1 $2" in
+      "workflow run") cat > "#{dir}/payload.json"; echo "https://github.com/Cerulean-VC/cerulean-vc.github.io/actions/runs/123" ;;
+      "run watch") exit #{watch_exit} ;;
+      api*) case "$*" in
+        *substack-sync.yml*) cat "#{dir}/scripts/substack-sync.yml" ;;
+        *writing.yml*) cat "#{dir}/_data/writing.yml" ;;
+        *) exit 1 ;;
+      esac ;;
+      *) exit 1 ;;
+    esac
+  SH
+  File.chmod(0o755, File.join(bin, "gh"))
+  feed_path = File.join(dir, "feed.xml")
+  File.write(feed_path, build_rss(posts), encoding: "UTF-8")
+  FileUtils.rm_f(File.join(dir, "payload.json"))
+  run_cmd(
+    ["bundle", "exec", "ruby", File.join(SITE_ROOT, "scripts", "dispatch-sync.rb"), "--feed-file", feed_path, *flags],
+    chdir: SITE_ROOT, env: { "PATH" => "#{bin}:#{ENV['PATH']}" }
+  )
+end
+
+test(20, "Handoff: only new posts are sent, and the result matches reading the feed directly") do
+  Dir.mktmpdir do |dir|
+    setup_fixture(dir)
+    _out, err, status = run_dispatch(dir, [HANDOFF_POST, HANDOFF_OLD_POST])
+    assert(status.success?, "dispatch succeeded: #{err}")
+    payload = JSON.parse(File.read(File.join(dir, "payload.json"), encoding: "UTF-8"))
+    assert_eq("false", payload["dry_run"], "real run requested")
+    items = SubstackSync.parse_items(payload["items_json"])
+    assert_eq([HANDOFF_POST[:url]], items.map { |i| i[:raw_url] }, "only the new post is sent")
+
+    quiet = { today: Date.new(2026, 12, 31), dry_run: true, out: StringIO.new, err: StringIO.new }
+    direct = SubstackSync.sync(root: dir, feed_xml: build_rss([HANDOFF_POST]), **quiet)
+    handed = SubstackSync.sync(root: dir, feed_items: items, **quiet)
+    assert_eq(1, handed[:added_count], "post accepted")
+    assert_eq(direct, handed, "same result either way")
+  end
+end
+
+test(21, "Handoff: quiet with nothing new, previews on request, fails when the GitHub run fails") do
+  Dir.mktmpdir do |dir|
+    setup_fixture(dir)
+    payload_path = File.join(dir, "payload.json")
+
+    _out, _err, status = run_dispatch(dir, [HANDOFF_OLD_POST])
+    assert(status.success?, "nothing new is a success")
+    assert(!File.exist?(payload_path), "no workflow started")
+
+    _out, _err, status = run_dispatch(dir, [HANDOFF_OLD_POST], "--dry-run")
+    assert(status.success?, "preview succeeds")
+    assert_eq({ "items_json" => "[]", "dry_run" => "true" }, JSON.parse(File.read(payload_path)), "empty preview sent")
+
+    _out, err, status = run_dispatch(dir, [HANDOFF_POST], watch_exit: 1)
+    assert_eq(1, status.exitstatus, "failed run is reported")
+    assert(err.include?("actions/runs/123"), "failure links to the run")
+  end
+end
+
+test(22, "Handoff items get every safety check, and malformed items change nothing") do
+  Dir.mktmpdir do |dir|
+    orig_yml = setup_fixture(dir)
+    items_path = File.join(dir, "items.json")
+    cmd = ["bundle", "exec", "ruby", File.join(SITE_ROOT, "scripts", "sync-substack.rb"), "--root", dir, "--items-file", items_path]
+    env = { "RESTRICTED_TERMS" => "RedactedPharmaExample" }
+    item = { raw_title: "Post", raw_url: HANDOFF_POST[:url], raw_date: HANDOFF_POST[:pub_date], raw_dek: "" }
+
+    cases = {
+      JSON.generate([item.merge(raw_dek: "redactedpharmaexample")]) => 2,
+      JSON.generate([item.merge(raw_url: "https://evil.example/p/x")]) => 2,
+      JSON.generate([item.merge(raw_date: "not a date")]) => 2,
+      "not json" => 1,
+      "{}" => 1,
+      '["x"]' => 1,
+      "" => 1,
+      "[]" => 0
+    }
+    cases.each do |body, code|
+      File.write(items_path, body, encoding: "UTF-8")
+      out, err, status = run_cmd(cmd, chdir: SITE_ROOT, env: env)
+      assert_eq(code, status.exitstatus, "exit code for #{body.inspect}")
+      assert(!(out + err).downcase.include?("redactedpharmaexample"), "restricted name absent from logs")
+      assert_eq(orig_yml, File.read(File.join(dir, "_data", "writing.yml"), encoding: "UTF-8"), "writing.yml unchanged")
+    end
   end
 end
 
