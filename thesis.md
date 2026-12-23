@@ -4,7 +4,7 @@ title: Software is coming for the rest of the economy.
 seo_title: AI and Open-Source Investment Thesis
 permalink: /thesis/
 description: Cerulean backs founders using AI and open-source infrastructure to expand software into the services and operations that run the physical economy.
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-23
 version: 4
 version_date: November 2026
 lede: Cerulean backs founders using AI to expand software into the services and operations that run the physical economy. Open-source models and scientific tools, shared data and standards, and deep industry knowledge give small teams the foundations to understand these systems, perform more of their work and build larger businesses.
@@ -30,6 +30,10 @@ further:
     url: https://ceruleanventures.substack.com/p/what-software-can-actually-run-in
   - title: What Happens When Software Starts Doing the Trader's Job?
     url: https://ceruleanventures.substack.com/p/what-happens-when-software-starts
+  - title: Who Washes the Funnel?
+    url: https://ceruleanventures.substack.com/p/who-washes-the-funnel
+  - title: Where Do You Put the Robot?
+    url: https://ceruleanventures.substack.com/p/where-do-you-put-the-robot
   - title: "Report from the Norrsken Fixathon: From Public Data to a Physical AI Product in 48 hours"
     url: https://ceruleanventures.substack.com/p/report-from-the-norrsken-fixathon
 ---

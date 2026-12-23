@@ -1,6 +1,18 @@
 # Essays on Substack, newest first.
 # sectors: ids from sectors.yml. The home page shows the newest essay for each sector.
 
+- title: "Where Do You Put the Robot?"
+  url: https://ceruleanventures.substack.com/p/where-do-you-put-the-robot
+  date: 2026-12-21
+  dek: "Why I’m betting on open source to beat the big AI labs in the physical economy, and how a race to the bottom can still produce some very large companies."
+  sectors: [energy]
+
+- title: "Who Washes the Funnel?"
+  url: https://ceruleanventures.substack.com/p/who-washes-the-funnel
+  date: 2026-12-07
+  dek: "How cheaper comparisons could change what scientists buy and what drug manufacturers pay software companies to do."
+  sectors: [manufacturing]
+
 - title: "What Happens When Software Starts Doing the Trader’s Job?"
   url: https://ceruleanventures.substack.com/p/what-happens-when-software-starts
   date: 2026-11-26

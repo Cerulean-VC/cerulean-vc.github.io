@@ -1,0 +1,132 @@
+name: Sync Substack to Writing
+
+on:
+  schedule:
+    # Weekly on Thursdays at 09:17 UTC (after typical Monday–Wednesday launches).
+    - cron: "17 9 * * 4"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview additions without committing or rebuilding"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: substack-writing-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out site repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Ruby and Bundler
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Sync Substack RSS feed
+        id: sync
+        env:
+          RESTRICTED_TERMS: ${{ secrets.RESTRICTED_TERMS }}
+          DRY_RUN: ${{ inputs.dry_run == true && 'true' || 'false' }}
+        run: |
+          ARGS=(--summary-file "${RUNNER_TEMP}/sync-summary.json")
+          if [[ "$DRY_RUN" == "true" ]]; then
+            ARGS+=(--dry-run)
+          fi
+
+          set +e
+          bundle exec ruby scripts/sync-substack.rb "${ARGS[@]}"
+          STATUS=$?
+          set -e
+
+          if [[ "$STATUS" -ne 0 && "$STATUS" -ne 2 ]]; then
+            echo "Sync failed with exit code ${STATUS}." >&2
+            exit "$STATUS"
+          fi
+
+          ADDED=$(ruby -rjson -e 'puts JSON.parse(File.read(ARGV[0])).fetch("added_count")' "${RUNNER_TEMP}/sync-summary.json")
+          HELD=$(ruby -rjson -e 'puts JSON.parse(File.read(ARGV[0])).fetch("held_count")' "${RUNNER_TEMP}/sync-summary.json")
+          REJECTED=$(ruby -rjson -e 'puts JSON.parse(File.read(ARGV[0])).fetch("rejected_count")' "${RUNNER_TEMP}/sync-summary.json")
+
+          echo "added=${ADDED}" >> "$GITHUB_OUTPUT"
+          echo "held=${HELD}" >> "$GITHUB_OUTPUT"
+          echo "rejected=${REJECTED}" >> "$GITHUB_OUTPUT"
+          echo "dry_run=${DRY_RUN}" >> "$GITHUB_OUTPUT"
+
+      - name: Build, audit and push updates
+        id: publish
+        if: steps.sync.outputs.added != '0' && steps.sync.outputs.dry_run != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          COUNT="${{ steps.sync.outputs.added }}"
+          export COMMIT_MESSAGE="Add ${COUNT} new Substack post(s) to Writing"
+          bash scripts/publish-sync.sh
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Request GitHub Pages rebuild and wait for completion
+        if: steps.sync.outputs.added != '0' && steps.sync.outputs.dry_run != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_SHA: ${{ steps.publish.outputs.sha }}
+        run: |
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds" > /dev/null
+
+          for i in $(seq 1 30); do
+            BUILD_JSON="$(gh api "repos/${GITHUB_REPOSITORY}/pages/builds/latest")"
+            STATUS="$(ruby -rjson -e 'puts JSON.parse(STDIN.read)["status"]' <<< "$BUILD_JSON")"
+            COMMIT="$(ruby -rjson -e 'puts JSON.parse(STDIN.read)["commit"]' <<< "$BUILD_JSON")"
+            echo "Pages build poll ${i}: status=${STATUS} commit=${COMMIT}"
+
+            if [[ "$COMMIT" == "$EXPECTED_SHA" && "$STATUS" == "built" ]]; then
+              exit 0
+            fi
+            if [[ "$COMMIT" == "$EXPECTED_SHA" && "$STATUS" == "errored" ]]; then
+              echo "ERROR: GitHub Pages build errored for ${EXPECTED_SHA}." >&2
+              exit 1
+            fi
+            sleep 10
+          done
+
+          echo "ERROR: Timed out waiting for GitHub Pages build of ${EXPECTED_SHA}." >&2
+          exit 1
+
+      - name: Confirm new post(s) appear on live Writing page
+        if: steps.sync.outputs.added != '0' && steps.sync.outputs.dry_run != 'true'
+        run: |
+          bundle exec ruby -rjson -rnet/http -ruri -e '
+            summary = JSON.parse(File.read(ARGV[0]))
+            urls = summary.fetch("added").map { |e| e.fetch("url") }
+            uri = URI("https://cerulean.vc/writing/")
+
+            12.times do |attempt|
+              res = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 15, read_timeout: 20) do |http|
+                http.get("#{uri.path}?cb=#{Time.now.to_i}-#{attempt}")
+              end
+              if res.is_a?(Net::HTTPSuccess) && urls.all? { |u| res.body.include?(u) }
+                puts "PASS: Confirmed #{urls.size} new post(s) live on https://cerulean.vc/writing/"
+                exit 0
+              end
+              sleep 10
+            end
+
+            abort("ERROR: Newly published post URL(s) did not appear on https://cerulean.vc/writing/ in time.")
+          ' "${RUNNER_TEMP}/sync-summary.json"
+
+      - name: Alert on held or rejected feed items
+        if: steps.sync.outputs.held != '0' || steps.sync.outputs.rejected != '0'
+        run: |
+          echo "ALERT: Substack sync withheld ${{ steps.sync.outputs.held }} disclosure-held item(s) and rejected ${{ steps.sync.outputs.rejected }} invalid item(s)." >&2
+          exit 1

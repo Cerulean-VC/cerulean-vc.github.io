@@ -1,0 +1,8 @@
+# Configuration for weekly Substack -> cerulean.vc/writing sync.
+# Only posts published strictly after cutoff_date are eligible.
+# Add a canonical Substack URL to skip_urls to keep a removed post off the site.
+feed_url: https://ceruleanventures.substack.com/feed
+allowed_host: ceruleanventures.substack.com
+cutoff_date: "2026-12-21T18:32:28Z"
+max_dek_length: 200
+skip_urls: []

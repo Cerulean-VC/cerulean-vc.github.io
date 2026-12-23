@@ -4,7 +4,7 @@ title: Writing
 seo_title: Investment Notes and Essays
 permalink: /writing/
 description: Read Cerulean's company investment notes and essays on AI, open-source strategy and the industries that run the physical economy.
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-23
 redirect_from:
   - /articles/
   - /articles/cerulean-ventures-blog/
@@ -24,7 +24,7 @@ redirect_from:
     <div class="entry-main">
       <a href="{{ w.url }}">{{ w.title | escape }}</a>
       {%- if w.dek %}
-      <p>{{ w.dek }}</p>
+      <p>{{ w.dek | escape }}</p>
       {%- endif %}
     </div>
   </div>
